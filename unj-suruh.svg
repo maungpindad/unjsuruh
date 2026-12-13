@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="104" height="79" viewBox="0 0 104 79">
+  <g transform="translate(0 1)">
+    <path fill="#006b71" d="M35 23c0-5 3-8 8-8h14v20c0 4-3 7-7 7s-7-3-7-7V24h-8zm1 0h7v12c0 7 4 11 11 11 8 0 13-5 13-12V21h-7v13c0 3-2 5-5 5s-5-2-5-5V23H36z"/>
+    <path fill="#009aa7" d="M32 14 49 6l17 6-17 9-17-7Zm6 5 11 5 11-6v5c-3 4-8 6-13 6l-9-4z"/>
+    <path fill="#006b71" d="m32 14 17 3 17-5-17 9z"/>
+    <path fill="none" stroke="#ffb500" stroke-width="1.7" stroke-linecap="round" d="M34 15v8m-5 14h8m-11-4h8m-4-4h7"/>
+    <path fill="#c6f6ed" stroke="#028e95" stroke-width="2" d="m61 25 11-3 4 14-11 3z"/>
+    <path fill="none" stroke="#028e95" stroke-width="1.3" stroke-linecap="round" d="m65 28 5-1m-4 4 5-1m-4 4 5-1"/>
+    <path fill="#ffb500" d="m68 43 8-5-5-2 3-5 9 5c2 1 2 3 0 4l-12 7z"/>
+  </g>
+  <text x="52" y="62" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="24" letter-spacing="-1.65"><tspan fill="#008b93">unj</tspan><tspan fill="#ffb500">suruh</tspan></text>
+  <path d="M14 67h76" stroke="#0d9488" stroke-width=".5"/>
+  <text x="52" y="73" text-anchor="middle" font-family="Arial, sans-serif" font-size="4.4" font-weight="700" fill="#0d9488">DARI MAHASISWA UNTUK MAHASISWA</text>
+</svg>

@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Masuk ke akun demo UNJ Suruh.">
+    <title>Masuk ke Akun — UNJ Suruh</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap">
+    <link rel="icon" href="./unj-suruh.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./register.css">
+    <link rel="stylesheet" href="./login.css">
+    <script src="./login.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#login-form">Lewati ke formulir</a>
+    <main class="registration-page login-page">
+      <section class="registration-panel registration-panel--brand login-brand-panel" aria-labelledby="welcome-title">
+        <div class="registration-content login-brand-content">
+          <a class="brand registration-brand" href="./index.html">
+            <img src="./unj-suruh.svg" width="104" height="79" alt="UNJ Suruh — dari mahasiswa untuk mahasiswa">
+          </a>
+          <header class="registration-intro">
+            <h2 id="welcome-title">Selamat Datang Kembali!</h2>
+            <p>Masuk untuk memantau tugas berjalan, memberikan bantuan, atau mencairkan hasil pekerjaanmu.</p>
+          </header>
+          <ul class="registration-benefits card-list">
+            <li class="registration-benefit">
+              <span class="registration-feature-icon">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c2 2 6.2 3.6 9 4v5c0 5.3-4 9-9 11-5-2-9-5.7-9-11V6c2.8-.4 7-2 9-4z" fill="currentColor" stroke="none"/><path d="m8.5 12 2.2 2.2 4.8-4.8" stroke="white"/></svg>
+              </span>
+              <div><h3>Eksklusif Civitas UNJ</h3><p>Verifikasi akun menggunakan KTM dan email resmi kampus.</p></div>
+            </li>
+            <li class="registration-benefit">
+              <span class="registration-feature-icon">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8V4h13v4M8 4a2 2 0 0 1-2 2m9-2a2 2 0 0 0 2 2"/><rect x="2" y="8" width="20" height="13" rx="2" fill="currentColor"/><path d="M22 12h-7a2.5 2.5 0 1 0 0 5h7m-7-2.5h.25" stroke="white"/></svg>
+              </span>
+              <div><h3>Pembayaran Transparan</h3><p>Pantau status pencairan dana dan riwayat transaksi dengan mudah.</p></div>
+            </li>
+            <li class="registration-benefit">
+              <span class="registration-feature-icon">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h14a2 2 0 0 1 2 2v10"/><path d="M4 8h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-5l-5 3v-3H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2Z" fill="currentColor" stroke="none"/></svg>
+              </span>
+              <div><h3>Akses Chat Langsung</h3><p>Lanjutkan obrolan dengan client atau worker secara real-time.</p></div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="registration-panel login-form-panel" aria-labelledby="login-title">
+        <div class="login-card">
+          <header class="registration-heading">
+            <h1 id="login-title">Masuk ke Akun</h1>
+            <p>Lanjutkan urusan kampusmu dengan mudah.</p>
+          </header>
+
+          <form class="registration-form login-form" id="login-form" method="post" tabindex="-1" novalidate>
+            <div class="registration-field">
+              <label for="login-id">Email UNJ atau NIM</label>
+              <input class="registration-control" id="login-id" type="text" autocomplete="username" autocapitalize="none" spellcheck="false" placeholder="nama@mhs.unj.ac.id atau 1512XXXXXX" aria-describedby="login-id-error" required>
+              <p class="registration-error" id="login-id-error" aria-live="polite"></p>
+            </div>
+            <div class="registration-field">
+              <label for="login-password">Kata Sandi</label>
+              <div class="login-password-control">
+                <input class="registration-control" id="login-password" type="password" autocomplete="current-password" placeholder="••••••••" aria-describedby="login-password-error" minlength="6" required>
+                <button class="login-password-toggle" id="password-toggle" type="button" aria-label="Tampilkan kata sandi" aria-pressed="false" aria-controls="login-password" disabled>
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12a11.5 11.5 0 0 1 20 0 11.5 11.5 0 0 1-20 0z"/><circle cx="12" cy="12" r="3"/><path class="login-eye-slash" d="m3 3 18 18"/></svg>
+                </button>
+              </div>
+              <p class="registration-error" id="login-password-error" aria-live="polite"></p>
+            </div>
+            <div class="login-help">
+              <label class="registration-agreement login-remember">
+                <input id="remember-me" type="checkbox">
+                <span>Ingat Saya</span>
+              </label>
+              <button class="login-link" id="open-reset" type="button" aria-haspopup="dialog" disabled>Lupa kata sandi?</button>
+            </div>
+            <button class="button button--hero registration-submit" id="login-submit" type="submit" disabled>Masuk ke Akun</button>
+            <p class="registration-error login-storage-error" id="login-error" role="alert" hidden></p>
+            <noscript><p>Aktifkan JavaScript untuk mencoba formulir masuk ini.</p></noscript>
+          </form>
+
+          <footer class="login-card-footer">Belum punya akun? <a class="login-link" href="./register.html">Daftar Sekarang</a></footer>
+        </div>
+      </section>
+
+      <dialog class="modal login-reset" id="reset-dialog" aria-labelledby="reset-title" aria-describedby="reset-description">
+        <div class="modal-inner">
+          <h2 id="reset-title">Lupa kata sandi?</h2>
+          <p id="reset-description">Masukkan email UNJ untuk mencoba simulasi pengiriman tautan reset.</p>
+          <form class="registration-form" id="reset-form" method="dialog" novalidate>
+            <div class="registration-field">
+              <label for="reset-email">Email UNJ</label>
+              <input class="registration-control" id="reset-email" type="email" autocomplete="email" placeholder="nama@mhs.unj.ac.id" aria-describedby="reset-email-error" required>
+              <p class="registration-error" id="reset-email-error" aria-live="polite"></p>
+            </div>
+            <div class="modal-actions">
+              <button class="button button--quiet" id="cancel-reset" type="button">Batal</button>
+              <button class="button button--hero" type="submit">Kirim Tautan</button>
+            </div>
+          </form>
+          <div id="reset-confirmation" hidden>
+            <p class="login-reset-message" role="status"></p>
+            <form class="modal-actions" method="dialog">
+              <button class="button button--hero">Kembali ke Login</button>
+            </form>
+          </div>
+        </div>
+      </dialog>
+    </main>
+  </body>
+</html>

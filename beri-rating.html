@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Nilai pengalamanmu setelah menyelesaikan tugas di UNJ Suruh.">
+    <title>Beri Rating — UNJ Suruh</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap">
+    <link rel="icon" href="./unj-suruh.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./cari-tugas.css">
+    <link rel="stylesheet" href="./beri-rating.css">
+    <script src="./market-shell.js" defer></script>
+    <script src="./beri-rating.js" defer></script>
+  </head>
+  <body>
+    <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></symbol>
+      <symbol id="i-bell" viewBox="0 0 24 24"><path d="M18 8a6 6 0 1 0-12 0c0 6-2.5 7.5-3 9h18c-.5-1.5-3-3-3-9m-8 12a2 2 0 0 0 4 0"/></symbol>
+      <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m7 9 5 5 5-5"/></symbol>
+      <symbol id="i-chat" viewBox="0 0 24 24"><path d="M20 11.5a8 8 0 0 1-8 8 8.5 8.5 0 0 1-3.6-.8L4 20l1.1-4.1A8 8 0 1 1 20 11.5Z"/></symbol>
+      <symbol id="i-wallet" viewBox="0 0 24 24"><rect x="4" y="6" width="15" height="14" rx="2"/><path d="M4 8V5a2 2 0 0 1 2-2h10m3 8h-4a2 2 0 0 0 0 4h4"/></symbol>
+      <symbol id="i-check-circle" viewBox="0 0 24 24"><path d="M20 10a8 8 0 1 1-4-5m-8 7 3 3 8-9"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4 10-10"/></symbol>
+      <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="7" r="3.5"/><path d="M5 21v-3a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4v3"/></symbol>
+      <symbol id="i-file" viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zM14 3v6h5M8 12h8m-8 4h8"/></symbol>
+      <symbol id="i-settings" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="m9 3-.7 2.7-2 .9-2.4-.9-1.8 3 2 1.8v2.9l-2 1.8 1.8 3 2.5-.9 2 .9.6 2.8h4l.7-2.8 2-.9 2.4.9 1.8-3-2-1.8v-2.9l2-1.8-1.8-3-2.4.9-2-.9L13 3Z"/></symbol>
+      <symbol id="i-exit" viewBox="0 0 24 24"><path d="M9 4H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h4m6-13 5 5-5 5m5-5H8"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 11-8 11s-8-6-8-11a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2"/></symbol>
+      <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 3 6.4 7 .9-5.1 5 .9 7-5.8-3.4-5.8 3.4.9-7L2 9.3l7-.9L12 2z" fill="currentColor" stroke="none"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    </svg>
+    <a class="skip-link" href="#root">Lewati ke konten</a>
+    <header class="site-header market-header">
+      <div class="navbar">
+        <a class="brand" href="./index.html" aria-label="UNJ Suruh — Home"><img src="./unj-suruh.svg" width="72" height="55" alt="UNJ Suruh"></a>
+        <nav class="primary-nav" aria-label="Navigasi utama">
+          <a href="./index.html">Home</a>
+          <a href="./cari-tugas.html">Cari Tugas</a>
+          <a href="./index.html#leaderboard">Leaderboard</a>
+        </nav>
+        <form class="search" id="nav-search" action="./cari-tugas.html" role="search" aria-label="Pencarian navigasi">
+          <label class="sr-only" for="nav-query">Cari tugas atau jasa</label>
+          <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+          <input id="nav-query" name="q" type="search" placeholder="Cari tugas atau jasa..." autocomplete="off">
+        </form>
+        <div class="nav-actions market-nav-actions">
+          <a class="button button--hero" href="./post-tugas.html">Post Tugas</a>
+          <button class="market-bell" type="button" data-popover="market-notifications" aria-expanded="false" aria-controls="market-notifications" aria-label="Notifikasi, 2 belum dibaca">
+            <svg class="icon" aria-hidden="true"><use href="#i-bell"/></svg><span class="bell-dot" aria-hidden="true"></span>
+          </button>
+          <section class="market-popover notification-popover" id="market-notifications" aria-labelledby="notifications-heading" hidden>
+            <header class="notification-heading"><h2 id="notifications-heading">Notifikasi</h2><button class="market-link" id="mark-read" type="button">Tandai dibaca</button></header>
+            <ul class="notification-list card-list" id="notification-items">
+              <li class="notification-row is-unread">
+                <span class="notification-icon"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg></span>
+                <div><p><strong>Ahmad F.</strong> mengirim pesan: 'Kertasnya mau diprint warna?'</p><span class="notification-time">5 menit lalu <span class="unread-dot" aria-hidden="true"></span><span class="sr-only unread-label">Belum dibaca</span></span></div>
+              </li>
+              <li class="notification-row is-unread notification-row--wallet">
+                <span class="notification-icon"><svg class="icon" aria-hidden="true"><use href="#i-wallet"/></svg></span>
+                <div><p>Status Escrow: DP 50% berhasil diamankan oleh sistem.</p><span class="notification-time">1 jam lalu <span class="unread-dot" aria-hidden="true"></span><span class="sr-only unread-label">Belum dibaca</span></span></div>
+              </li>
+              <li class="notification-row notification-row--read">
+                <span class="notification-icon"><svg class="icon" aria-hidden="true"><use href="#i-check-circle"/></svg></span>
+                <div><p>Status Escrow: Dana telah ditransfer ke Volunteer</p><span class="notification-time">Baru Saja</span></div>
+              </li>
+            </ul>
+            <footer class="notification-footer"><button class="market-link" type="button" data-panel="notifications">Lihat Semua Notifikasi</button></footer>
+          </section>
+          <button class="market-profile" type="button" data-popover="market-profile" aria-expanded="false" aria-controls="market-profile" aria-label="Menu profil Ahmad Fadhlan">
+            <img src="./marketplace-avatar.webp" width="52" height="52" alt=""><svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg>
+          </button>
+          <section class="market-popover profile-popover" id="market-profile" aria-labelledby="profile-heading" hidden>
+            <header class="profile-heading">
+              <img src="./marketplace-avatar.webp" width="52" height="52" alt="">
+              <div><h2 id="profile-heading">Ahmad Fadhlan</h2><p class="profile-nim">1512XXXXXX</p><span class="verified-pill"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Mahasiswa UNJ Verified</span></div>
+            </header>
+            <div class="profile-wallet"><span>Saldo UNJ Suruh</span><strong>Rp 125.000</strong></div>
+            <ul class="card-list profile-links">
+              <li><button type="button" data-panel="profile"><svg class="icon" aria-hidden="true"><use href="#i-user"/></svg> Profil Saya</button></li>
+              <li><button class="profile-dashboard" type="button" data-panel="dashboard"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg> Tugas Saya (Dashboard) <span id="dashboard-count">2</span></button></li>
+              <li><button type="button" data-panel="settings"><svg class="icon" aria-hidden="true"><use href="#i-settings"/></svg> Pengaturan Akun</button></li>
+            </ul>
+            <footer class="profile-footer"><a href="./login.html" id="market-logout"><svg class="icon" aria-hidden="true"><use href="#i-exit"/></svg> Keluar (Log Out)</a></footer>
+          </section>
+        </div>
+      </div>
+    </header>
+
+    <main class="rating-page" id="root" tabindex="-1">
+      <div class="rating-content">
+        <header class="rating-hero">
+          <span class="rating-hero-icon" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span>
+          <div class="rating-hero-copy">
+            <h1>Tugas selesai dikerjakan!</h1>
+            <p id="rating-hero-message">Dana Rp 25.000 sudah dicairkan ke volunteer. Yuk, nilai pengalamanmu.</p>
+          </div>
+          <div class="rating-role">
+            <span id="rating-role-label">Simulasi Peran:</span>
+            <div class="rating-role-options" role="group" aria-labelledby="rating-role-label">
+              <button type="button" data-rating-role="client" aria-pressed="true">Sebagai Client</button>
+              <button type="button" data-rating-role="volunteer" aria-pressed="false">Sebagai Volunteer</button>
+            </div>
+          </div>
+        </header>
+
+        <article class="card-surface rating-review" aria-labelledby="rating-name">
+          <header class="rating-person" aria-live="polite">
+            <span class="avatar rating-avatar">
+              <span id="rating-initials" aria-hidden="true">RA</span>
+              <span class="rating-verified"><svg class="icon" role="img" aria-label="Mahasiswa UNJ terverifikasi"><use href="#i-check"/></svg></span>
+            </span>
+            <div>
+              <h2 id="rating-name">Rafif Wiryawan</h2>
+              <p id="rating-profile">FT · Pend. Teknik Informatika · 42 tugas selesai</p>
+            </div>
+            <span class="rating-score-pill"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><span class="sr-only">Rating </span><span id="rating-profile-score">4.9</span></span>
+          </header>
+
+          <form class="rating-form" id="rating-form">
+            <section class="rating-primary" aria-labelledby="rating-question">
+              <h3 id="rating-question">Bagaimana pengalamanmu dengan Rafif?</h3>
+              <p id="rating-hint">Rating kamu membantu volunteer lain naik di leaderboard.</p>
+              <div class="rating-stars" role="radiogroup" aria-labelledby="rating-question" aria-describedby="rating-hint" data-rating-group="overall"></div>
+              <output class="rating-sentiment" data-rating-sentiment>Luar biasa!</output>
+            </section>
+
+            <div class="rating-criteria">
+              <section class="rating-criterion" aria-labelledby="rating-criterion-1">
+                <h3 id="rating-criterion-1" data-rating-criterion>Ketepatan waktu</h3>
+                <div class="rating-stars" role="radiogroup" aria-labelledby="rating-criterion-1" data-rating-group="criterion-1"></div>
+                <output class="rating-criterion-sentiment" data-rating-sentiment hidden></output>
+              </section>
+              <section class="rating-criterion" aria-labelledby="rating-criterion-2">
+                <h3 id="rating-criterion-2" data-rating-criterion>Komunikasi</h3>
+                <div class="rating-stars" role="radiogroup" aria-labelledby="rating-criterion-2" data-rating-group="criterion-2"></div>
+                <output class="rating-criterion-sentiment" data-rating-sentiment hidden></output>
+              </section>
+              <section class="rating-criterion" aria-labelledby="rating-criterion-3">
+                <h3 id="rating-criterion-3" data-rating-criterion>Kualitas hasil</h3>
+                <div class="rating-stars" role="radiogroup" aria-labelledby="rating-criterion-3" data-rating-group="criterion-3"></div>
+                <output class="rating-criterion-sentiment" data-rating-sentiment hidden></output>
+              </section>
+            </div>
+
+            <section aria-labelledby="rating-tags-title">
+              <div class="rating-field-heading">
+                <h3 id="rating-tags-title">Apa yang bikin kamu puas?</h3>
+                <span id="rating-tags-hint">Pilih lebih dari satu</span>
+              </div>
+              <div class="rating-tags" id="rating-tags" role="group" aria-labelledby="rating-tags-title" aria-describedby="rating-tags-hint"></div>
+            </section>
+
+            <div class="rating-written">
+              <div class="rating-field-heading">
+                <label for="rating-review-text">Tulis ulasan</label>
+                <span id="rating-written-hint">Opsional</span>
+              </div>
+              <div class="rating-textbox">
+                <textarea id="rating-review-text" name="review" rows="3" maxlength="300" aria-describedby="rating-written-hint rating-counter" placeholder="Ceritakan pengalamanmu...">Cepet banget, dokumen sampai sebelum kelas mulai. Rapi dan sopan, pasti pakai lagi!</textarea>
+                <span class="rating-counter" id="rating-counter">83/300</span>
+              </div>
+              <label class="rating-identity"><input type="checkbox" name="show-name" id="rating-show-name" checked> Tampilkan nama saya di ulasan (bukan anonim)</label>
+            </div>
+
+            <div class="rating-actions">
+              <a class="button button--outline" href="./cari-tugas.html">Lewati</a>
+              <button class="button button--solid" type="submit" id="rating-submit" aria-haspopup="dialog" disabled>Kirim Rating</button>
+            </div>
+            <noscript><p>Aktifkan JavaScript untuk mencoba simulasi rating.</p></noscript>
+          </form>
+        </article>
+      </div>
+
+      <aside class="rating-sidebar" aria-label="Ringkasan tugas dan rating">
+        <section class="card-surface rating-side-card" aria-labelledby="rating-summary">
+          <h2 id="rating-summary">Ringkasan Tugas</h2>
+          <span class="rating-category">Print &amp; Antar</span>
+          <h3>Print &amp; Antar Dokumen ke Gedung M</h3>
+          <ul class="card-list rating-task-meta">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Kampus A Rawamangun</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg><span>Selesai hari ini, <time datetime="12:18">12.18</time></span></li>
+          </ul>
+          <p class="rating-reward"><span>Imbalan dibayar</span><strong>Rp 25.000</strong></p>
+        </section>
+
+        <section class="card-surface rating-side-card" aria-labelledby="rating-payment">
+          <h2 id="rating-payment">Status Pembayaran</h2>
+          <ol class="card-list rating-timeline">
+            <li><span class="rating-timeline-check"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span><span>Volunteer ditemukan</span><time datetime="11:02">11.02</time></li>
+            <li><span class="rating-timeline-check"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span><span>DP 50% ditahan</span><time datetime="11:05">11.05</time></li>
+            <li><span class="rating-timeline-check"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span><span>Dikerjakan</span><time datetime="12:10">12.10</time></li>
+            <li><span class="rating-timeline-check"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span><strong>Dana cair</strong><time datetime="12:18">12.18</time></li>
+          </ol>
+        </section>
+
+        <section class="card-surface rating-side-card" aria-labelledby="rating-breakdown-title">
+          <div class="rating-breakdown-heading">
+            <h2 id="rating-breakdown-title">Rating Rafif</h2>
+            <span id="rating-review-count">38 ulasan</span>
+          </div>
+          <div class="rating-breakdown">
+            <p class="rating-average"><strong id="rating-average">4.9</strong><span>dari 5.0</span></p>
+            <ol class="card-list rating-bars" reversed>
+              <li><span aria-hidden="true">5</span><progress value="34" max="38" aria-label="Ulasan dengan 5 bintang"></progress><span>34</span></li>
+              <li><span aria-hidden="true">4</span><progress value="3" max="38" aria-label="Ulasan dengan 4 bintang"></progress><span>3</span></li>
+              <li><span aria-hidden="true">3</span><progress value="1" max="38" aria-label="Ulasan dengan 3 bintang"></progress><span>1</span></li>
+              <li><span aria-hidden="true">2</span><progress value="0" max="38" aria-label="Ulasan dengan 2 bintang"></progress><span>0</span></li>
+              <li><span aria-hidden="true">1</span><progress value="0" max="38" aria-label="Ulasan dengan 1 bintang"></progress><span>0</span></li>
+            </ol>
+          </div>
+        </section>
+      </aside>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-columns">
+        <div class="footer-brand">
+          <a class="brand" href="./index.html" aria-label="UNJ Suruh — Home"><img src="./unj-suruh.svg" width="104" height="79" alt="UNJ Suruh"></a>
+          <p>Platform micro-task &amp; errand services<br> khusus civitas akademika UNJ.</p>
+        </div>
+        <nav aria-labelledby="footer-menu"><h2 id="footer-menu">Menu</h2><ul><li><a href="./index.html">Home</a></li><li><a href="./cari-tugas.html">Cari Tugas</a></li><li><a href="./index.html#leaderboard">Leaderboard</a></li><li><a href="./post-tugas.html">Post Tugas</a></li></ul></nav>
+        <nav aria-labelledby="footer-help"><h2 id="footer-help">Bantuan</h2><ul><li><a href="./cari-tugas.html#cara-kerja">Cara Kerja</a></li><li><button type="button" data-panel="faq">FAQ</button></li><li><button type="button" data-panel="terms">Syarat &amp; Ketentuan</button></li><li><button type="button" data-panel="privacy">Kebijakan Privasi</button></li></ul></nav>
+        <div><h2>Kontak Kampus</h2><address><a href="mailto:support@unjsuruh.ac.id">support@unjsuruh.ac.id</a><p>Kampus A Universitas Negeri Jakarta<br>Rawamangun, Jakarta Timur</p></address></div>
+      </div>
+      <p class="copyright">&copy; 2026 UNJ Suruh. All rights reserved.</p>
+    </footer>
+
+    <dialog class="modal" id="market-dialog" aria-labelledby="dialog-title" aria-describedby="dialog-description">
+      <div class="modal-inner">
+        <button class="modal-close" type="button" aria-label="Tutup dialog" data-close><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+        <h2 id="dialog-title"></h2><p id="dialog-description"></p><div id="dialog-content"></div>
+      </div>
+    </dialog>
+    <div class="toast" id="market-toast" role="status"></div>
+
+    <template id="rating-star-template">
+      <label class="rating-star">
+        <input class="sr-only" type="radio">
+        <svg class="icon" aria-hidden="true"><use href="#i-star"/></svg>
+      </label>
+    </template>
+    <template id="rating-tag-template">
+      <button class="rating-tag" type="button" aria-pressed="false"><svg class="icon" aria-hidden="true" hidden><use href="#i-check"/></svg><span></span></button>
+    </template>
+    <template id="rating-success-template">
+      <p class="rating-demo-note">Ini simulasi. Tidak ada ulasan yang dipublikasikan atau poin reputasi yang diubah.</p>
+      <div class="modal-actions"><a class="button button--solid" href="./cari-tugas.html">Kembali ke Cari Tugas</a></div>
+    </template>
+  </body>
+</html>
