@@ -1,88 +1,260 @@
 <!doctype html>
 <html lang="id">
   <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Buat postingan tugas atau bantuan untuk mahasiswa Universitas Negeri Jakarta.">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Buat postingan tugas atau bantuan untuk mahasiswa Universitas Negeri Jakarta."
+    />
     <title>Buat Postingan Tugas Baru — UNJ Suruh</title>
-    <link rel="icon" href="./unj-suruh.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="./style.css">
-    <link rel="stylesheet" href="./cari-tugas.css">
-    <link rel="stylesheet" href="./post-tugas.css">
+    <link rel="icon" href="./unj-suruh.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="./cari-tugas.css" />
+    <link rel="stylesheet" href="./post-tugas.css" />
     <script src="./market-shell.js" defer></script>
     <script src="./task-storage.js" defer></script>
     <script src="./post-tugas.js" defer></script>
   </head>
   <body>
-    <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></symbol>
-      <symbol id="i-bell" viewBox="0 0 24 24"><path d="M18 8a6 6 0 1 0-12 0c0 6-2.5 7.5-3 9h18c-.5-1.5-3-3-3-9m-8 12a2 2 0 0 0 4 0"/></symbol>
-      <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m7 9 5 5 5-5"/></symbol>
-      <symbol id="i-chat" viewBox="0 0 24 24"><path d="M20 11.5a8 8 0 0 1-8 8 8.5 8.5 0 0 1-3.6-.8L4 20l1.1-4.1A8 8 0 1 1 20 11.5Z"/></symbol>
-      <symbol id="i-wallet" viewBox="0 0 24 24"><rect x="4" y="6" width="15" height="14" rx="2"/><path d="M4 8V5a2 2 0 0 1 2-2h10m3 8h-4a2 2 0 0 0 0 4h4"/></symbol>
-      <symbol id="i-check-circle" viewBox="0 0 24 24"><path d="M20 10a8 8 0 1 1-4-5m-8 7 3 3 8-9"/></symbol>
-      <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4 10-10"/></symbol>
-      <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="7" r="3.5"/><path d="M5 21v-3a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4v3"/></symbol>
-      <symbol id="i-file" viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zM14 3v6h5M8 12h8m-8 4h8"/></symbol>
-      <symbol id="i-settings" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="m9 3-.7 2.7-2 .9-2.4-.9-1.8 3 2 1.8v2.9l-2 1.8 1.8 3 2.5-.9 2 .9.6 2.8h4l.7-2.8 2-.9 2.4.9 1.8-3-2-1.8v-2.9l2-1.8-1.8-3-2.4.9-2-.9L13 3Z"/></symbol>
-      <symbol id="i-exit" viewBox="0 0 24 24"><path d="M9 4H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h4m6-13 5 5-5 5m5-5H8"/></symbol>
-      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 11-8 11s-8-6-8-11a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="2.5"/></symbol>
-      <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2"/></symbol>
-      <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
-      <symbol id="i-back" viewBox="0 0 24 24"><path d="m11 6-6 6 6 6m-6-6h14"/></symbol>
-      <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="12" rx="1.5"/><path d="M9 20h6m-3 0v-4"/></symbol>
-      <symbol id="i-document" viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zM14 3v6h5"/></symbol>
+    <svg
+      class="icon-library"
+      xmlns="http://www.w3.org/2000/svg"
+      aria-hidden="true"
+    >
+      <symbol id="i-search" viewBox="0 0 24 24">
+        <circle cx="10.5" cy="10.5" r="6.5" />
+        <path d="m16 16 4 4" />
+      </symbol>
+      <symbol id="i-bell" viewBox="0 0 24 24">
+        <path
+          d="M18 8a6 6 0 1 0-12 0c0 6-2.5 7.5-3 9h18c-.5-1.5-3-3-3-9m-8 12a2 2 0 0 0 4 0"
+        />
+      </symbol>
+      <symbol id="i-chevron" viewBox="0 0 24 24">
+        <path d="m7 9 5 5 5-5" />
+      </symbol>
+      <symbol id="i-chat" viewBox="0 0 24 24">
+        <path
+          d="M20 11.5a8 8 0 0 1-8 8 8.5 8.5 0 0 1-3.6-.8L4 20l1.1-4.1A8 8 0 1 1 20 11.5Z"
+        />
+      </symbol>
+      <symbol id="i-wallet" viewBox="0 0 24 24">
+        <rect x="4" y="6" width="15" height="14" rx="2" />
+        <path d="M4 8V5a2 2 0 0 1 2-2h10m3 8h-4a2 2 0 0 0 0 4h4" />
+      </symbol>
+      <symbol id="i-check-circle" viewBox="0 0 24 24">
+        <path d="M20 10a8 8 0 1 1-4-5m-8 7 3 3 8-9" />
+      </symbol>
+      <symbol id="i-check" viewBox="0 0 24 24">
+        <path d="m5 12 4 4 10-10" />
+      </symbol>
+      <symbol id="i-user" viewBox="0 0 24 24">
+        <circle cx="12" cy="7" r="3.5" />
+        <path d="M5 21v-3a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4v3" />
+      </symbol>
+      <symbol id="i-file" viewBox="0 0 24 24">
+        <path
+          d="M6 3h8l5 5v13H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zM14 3v6h5M8 12h8m-8 4h8"
+        />
+      </symbol>
+      <symbol id="i-settings" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="3" />
+        <path
+          d="m9 3-.7 2.7-2 .9-2.4-.9-1.8 3 2 1.8v2.9l-2 1.8 1.8 3 2.5-.9 2 .9.6 2.8h4l.7-2.8 2-.9 2.4.9 1.8-3-2-1.8v-2.9l2-1.8-1.8-3-2.4.9-2-.9L13 3Z"
+        />
+      </symbol>
+      <symbol id="i-exit" viewBox="0 0 24 24">
+        <path d="M9 4H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h4m6-13 5 5-5 5m5-5H8" />
+      </symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24">
+        <path d="M20 10c0 5-8 11-8 11s-8-6-8-11a8 8 0 1 1 16 0z" />
+        <circle cx="12" cy="10" r="2.5" />
+      </symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="8" />
+        <path d="M12 7v5l3 2" />
+      </symbol>
+      <symbol id="i-close" viewBox="0 0 24 24">
+        <path d="m6 6 12 12M18 6 6 18" />
+      </symbol>
+      <symbol id="i-back" viewBox="0 0 24 24">
+        <path d="m11 6-6 6 6 6m-6-6h14" />
+      </symbol>
+      <symbol id="i-monitor" viewBox="0 0 24 24">
+        <rect x="4" y="4" width="16" height="12" rx="1.5" />
+        <path d="M9 20h6m-3 0v-4" />
+      </symbol>
+      <symbol id="i-document" viewBox="0 0 24 24">
+        <path d="M6 3h8l5 5v13H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zM14 3v6h5" />
+      </symbol>
     </svg>
     <a class="skip-link" href="#root">Lewati ke konten</a>
     <header class="site-header market-header">
       <div class="navbar">
-        <a class="brand" href="./index.html" aria-label="UNJ Suruh — Home"><img src="./unj-suruh.svg" width="72" height="55" alt="UNJ Suruh"></a>
+        <a class="brand" href="./index.html" aria-label="UNJ Suruh — Home"
+          ><img src="./unj-suruh.svg" width="72" height="55" alt="UNJ Suruh"
+        /></a>
         <nav class="primary-nav" aria-label="Navigasi utama">
           <a href="./index.html">Home</a>
           <a href="./cari-tugas.html">Cari Tugas</a>
           <a href="./index.html#leaderboard">Leaderboard</a>
         </nav>
-        <form class="search" id="nav-search" action="./cari-tugas.html" role="search" aria-label="Pencarian navigasi">
+        <form
+          class="search"
+          id="nav-search"
+          action="./cari-tugas.html"
+          role="search"
+          aria-label="Pencarian navigasi"
+        >
           <label class="sr-only" for="nav-query">Cari tugas atau jasa</label>
-          <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
-          <input id="nav-query" name="q" type="search" placeholder="Cari tugas atau jasa..." autocomplete="off">
+          <svg class="icon" aria-hidden="true"><use href="#i-search" /></svg>
+          <input
+            id="nav-query"
+            name="q"
+            type="search"
+            placeholder="Cari tugas atau jasa..."
+            autocomplete="off"
+          />
         </form>
         <div class="nav-actions market-nav-actions">
-          <a class="button button--hero" href="./post-tugas.html" aria-current="page">Post Tugas</a>
-          <button class="market-bell" type="button" data-popover="market-notifications" aria-expanded="false" aria-controls="market-notifications" aria-label="Notifikasi, 2 belum dibaca">
-            <svg class="icon" aria-hidden="true"><use href="#i-bell"/></svg><span class="bell-dot" aria-hidden="true"></span>
+          <a
+            class="button button--hero"
+            href="./post-tugas.html"
+            aria-current="page"
+            >Post Tugas</a
+          >
+          <button
+            class="market-bell"
+            type="button"
+            data-popover="market-notifications"
+            aria-expanded="false"
+            aria-controls="market-notifications"
+            aria-label="Notifikasi, 2 belum dibaca"
+          >
+            <svg class="icon" aria-hidden="true"><use href="#i-bell" /></svg
+            ><span class="bell-dot" aria-hidden="true"></span>
           </button>
-          <section class="market-popover notification-popover" id="market-notifications" aria-labelledby="notifications-heading" hidden>
-            <header class="notification-heading"><h2 id="notifications-heading">Notifikasi</h2><button class="market-link" id="mark-read" type="button">Tandai dibaca</button></header>
+          <section
+            class="market-popover notification-popover"
+            id="market-notifications"
+            aria-labelledby="notifications-heading"
+            hidden
+          >
+            <header class="notification-heading"
+              ><h2 id="notifications-heading">Notifikasi</h2
+              ><button class="market-link" id="mark-read" type="button"
+                >Tandai dibaca</button
+              ></header
+            >
             <ul class="notification-list card-list" id="notification-items">
               <li class="notification-row is-unread">
-                <span class="notification-icon"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg></span>
-                <div><p><strong>Ahmad F.</strong> mengirim pesan: 'Kertasnya mau diprint warna?'</p><span class="notification-time">5 menit lalu <span class="unread-dot" aria-hidden="true"></span><span class="sr-only unread-label">Belum dibaca</span></span></div>
+                <span class="notification-icon"
+                  ><svg class="icon" aria-hidden="true">
+                    <use href="#i-chat" /></svg
+                ></span>
+                <div
+                  ><p
+                    ><strong>Ahmad F.</strong> mengirim pesan: 'Kertasnya mau
+                    diprint warna?'</p
+                  ><span class="notification-time"
+                    >5 menit lalu
+                    <span class="unread-dot" aria-hidden="true"></span
+                    ><span class="sr-only unread-label"
+                      >Belum dibaca</span
+                    ></span
+                  ></div
+                >
               </li>
               <li class="notification-row is-unread notification-row--wallet">
-                <span class="notification-icon"><svg class="icon" aria-hidden="true"><use href="#i-wallet"/></svg></span>
-                <div><p>Status Escrow: DP 50% berhasil diamankan oleh sistem.</p><span class="notification-time">1 jam lalu <span class="unread-dot" aria-hidden="true"></span><span class="sr-only unread-label">Belum dibaca</span></span></div>
+                <span class="notification-icon"
+                  ><svg class="icon" aria-hidden="true">
+                    <use href="#i-wallet" /></svg
+                ></span>
+                <div
+                  ><p>Status Escrow: DP 50% berhasil diamankan oleh sistem.</p
+                  ><span class="notification-time"
+                    >1 jam lalu
+                    <span class="unread-dot" aria-hidden="true"></span
+                    ><span class="sr-only unread-label"
+                      >Belum dibaca</span
+                    ></span
+                  ></div
+                >
               </li>
               <li class="notification-row notification-row--read">
-                <span class="notification-icon"><svg class="icon" aria-hidden="true"><use href="#i-check-circle"/></svg></span>
-                <div><p>Status Escrow: Dana telah ditransfer ke Volunteer</p><span class="notification-time">Baru Saja</span></div>
+                <span class="notification-icon"
+                  ><svg class="icon" aria-hidden="true">
+                    <use href="#i-check-circle" /></svg
+                ></span>
+                <div
+                  ><p>Status Escrow: Dana telah ditransfer ke Volunteer</p
+                  ><span class="notification-time">Baru Saja</span></div
+                >
               </li>
             </ul>
-            <footer class="notification-footer"><button class="market-link" type="button" data-panel="notifications">Lihat Semua Notifikasi</button></footer>
+            <footer class="notification-footer"
+              ><button
+                class="market-link"
+                type="button"
+                data-panel="notifications"
+                >Lihat Semua Notifikasi</button
+              ></footer
+            >
           </section>
-          <button class="market-profile" type="button" data-popover="market-profile" aria-expanded="false" aria-controls="market-profile" aria-label="Menu profil Ahmad Fadhlan">
-            <span class="avatar avatar--account" aria-hidden="true">AF</span><svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg>
+          <button
+            class="market-profile"
+            type="button"
+            data-popover="market-profile"
+            aria-expanded="false"
+            aria-controls="market-profile"
+            aria-label="Menu profil Ahmad Fadhlan"
+          >
+            <span class="avatar avatar--account" aria-hidden="true">AF</span
+            ><svg class="icon" aria-hidden="true">
+              <use href="#i-chevron" />
+            </svg>
           </button>
-          <section class="market-popover profile-popover" id="market-profile" aria-labelledby="profile-heading" hidden>
+          <section
+            class="market-popover profile-popover"
+            id="market-profile"
+            aria-labelledby="profile-heading"
+            hidden
+          >
             <a class="profile-heading" href="profil.html?user=af">
               <span class="avatar avatar--account" aria-hidden="true">AF</span>
-              <div><h2 id="profile-heading">Ahmad Fadhlan</h2><p class="profile-nim">1512XXXXXX</p><span class="verified-pill"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Mahasiswa UNJ Verified</span></div>
+              <div
+                ><h2 id="profile-heading">Ahmad Fadhlan</h2
+                ><p class="profile-nim">1512XXXXXX</p
+                ><span class="verified-pill"
+                  ><svg class="icon" aria-hidden="true">
+                    <use href="#i-check" />
+                  </svg>
+                  Mahasiswa UNJ Verified</span
+                ></div
+              >
             </a>
-            <div class="profile-wallet"><span>Saldo UNJ Suruh</span><strong>Rp 125.000</strong></div>
+            <div class="profile-wallet"
+              ><span>Saldo UNJ Suruh</span><strong>Rp 125.000</strong></div
+            >
             <ul class="card-list profile-links">
-              <li><a href="profil.html?user=af"><svg class="icon" aria-hidden="true"><use href="#i-user"/></svg> Profil Saya</a></li>
+              <li
+                ><a href="profil.html?user=af"
+                  ><svg class="icon" aria-hidden="true">
+                    <use href="#i-user" />
+                  </svg>
+                  Profil Saya</a
+                ></li
+              >
             </ul>
-            <footer class="profile-footer"><a href="login.html" class="logout-btn" id="market-logout"><svg class="icon" aria-hidden="true"><use href="#i-exit"/></svg> Keluar (Log Out)</a></footer>
+            <footer class="profile-footer"
+              ><a href="login.html" class="logout-btn" id="market-logout"
+                ><svg class="icon" aria-hidden="true">
+                  <use href="#i-exit" />
+                </svg>
+                Keluar (Log Out)</a
+              ></footer
+            >
           </section>
         </div>
       </div>
@@ -90,87 +262,275 @@
 
     <main class="post-page surface" id="root" tabindex="-1">
       <article class="post-card" aria-labelledby="post-heading">
-        <a class="market-link post-back" href="./index.html"><svg class="icon" aria-hidden="true"><use href="#i-back"/></svg> Kembali ke Homepage</a>
+        <a class="market-link post-back" href="./index.html"
+          ><svg class="icon" aria-hidden="true"><use href="#i-back" /></svg>
+          Kembali ke Homepage</a
+        >
         <header class="post-heading">
           <h1 id="post-heading">Buat Postingan Tugas Baru</h1>
-          <p>Isi rincian tugas atau bantuan yang kamu butuhkan agar mahasiswa lain bisa membantu.</p>
+          <p
+            >Isi rincian tugas atau bantuan yang kamu butuhkan agar mahasiswa
+            lain bisa membantu.</p
+          >
         </header>
         <form id="post-form" class="post-form" method="post" novalidate>
           <div class="post-field">
             <label for="post-title">Judul Tugas / Bantuan</label>
-            <input class="post-control" id="post-title" name="title" type="text" required maxlength="120" placeholder="Contoh: Bantu print 20 lembar &amp; antar ke Gedung M Kampus A" aria-describedby="post-title-error">
+            <input
+              class="post-control"
+              id="post-title"
+              name="title"
+              type="text"
+              required
+              maxlength="120"
+              placeholder="Contoh: Bantu print 20 lembar &amp; antar ke Gedung M Kampus A"
+              aria-describedby="post-title-error"
+            />
             <p class="post-error" id="post-title-error" aria-live="polite"></p>
           </div>
 
           <fieldset class="post-choices">
             <legend>Pilih Kategori</legend>
             <div class="post-categories">
-              <label class="post-category"><input class="sr-only" type="radio" name="category" value="errand"><span>Errand &amp; Jastip</span></label>
-              <label class="post-category"><input class="sr-only" type="radio" name="category" value="academic" checked><span>Akademik &amp; Tutoring</span></label>
-              <label class="post-category"><input class="sr-only" type="radio" name="category" value="creative"><span>Desain &amp; Media</span></label>
-              <label class="post-category"><input class="sr-only" type="radio" name="category" value="other"><span>Lainnya</span></label>
+              <label class="post-category"
+                ><input
+                  class="sr-only"
+                  type="radio"
+                  name="category"
+                  value="errand"
+                /><span>Errand &amp; Jastip</span></label
+              >
+              <label class="post-category"
+                ><input
+                  class="sr-only"
+                  type="radio"
+                  name="category"
+                  value="academic"
+                  checked
+                /><span>Akademik &amp; Tutoring</span></label
+              >
+              <label class="post-category"
+                ><input
+                  class="sr-only"
+                  type="radio"
+                  name="category"
+                  value="creative"
+                /><span>Desain &amp; Media</span></label
+              >
+              <label class="post-category"
+                ><input
+                  class="sr-only"
+                  type="radio"
+                  name="category"
+                  value="other"
+                /><span>Lainnya</span></label
+              >
             </div>
           </fieldset>
 
           <fieldset class="post-choices">
             <legend>Lokasi Pengerjaan / Pengantaran</legend>
             <div class="post-locations">
-              <label class="post-location"><input class="sr-only" type="radio" name="location" value="Kampus A (Rawamangun)"><span class="post-radio" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span><span class="post-location-label"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> Kampus A (Rawamangun)</span></label>
-              <label class="post-location"><input class="sr-only" type="radio" name="location" value="Kampus B (Velodrome)" checked><span class="post-radio" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span><span class="post-location-label"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> Kampus B (Velodrome)</span></label>
-              <label class="post-location"><input class="sr-only" type="radio" name="location" value="Kampus C"><span class="post-radio" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span><span class="post-location-label"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> Kampus C</span></label>
-              <label class="post-location"><input class="sr-only" type="radio" name="location" value="Online / Remote"><span class="post-radio" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span><span class="post-location-label"><svg class="icon post-monitor" aria-hidden="true"><use href="#i-monitor"/></svg> Online / Remote</span></label>
+              <label class="post-location"
+                ><input
+                  class="sr-only"
+                  type="radio"
+                  name="location"
+                  value="Kampus A (Rawamangun)"
+                /><span class="post-radio" aria-hidden="true"
+                  ><svg class="icon"><use href="#i-check" /></svg></span
+                ><span class="post-location-label"
+                  ><svg class="icon" aria-hidden="true">
+                    <use href="#i-pin" />
+                  </svg>
+                  Kampus A (Rawamangun)</span
+                ></label
+              >
+              <label class="post-location"
+                ><input
+                  class="sr-only"
+                  type="radio"
+                  name="location"
+                  value="Kampus B (Velodrome)"
+                  checked
+                /><span class="post-radio" aria-hidden="true"
+                  ><svg class="icon"><use href="#i-check" /></svg></span
+                ><span class="post-location-label"
+                  ><svg class="icon" aria-hidden="true">
+                    <use href="#i-pin" />
+                  </svg>
+                  Kampus B (Velodrome)</span
+                ></label
+              >
+              <label class="post-location"
+                ><input
+                  class="sr-only"
+                  type="radio"
+                  name="location"
+                  value="Kampus C"
+                /><span class="post-radio" aria-hidden="true"
+                  ><svg class="icon"><use href="#i-check" /></svg></span
+                ><span class="post-location-label"
+                  ><svg class="icon" aria-hidden="true">
+                    <use href="#i-pin" />
+                  </svg>
+                  Kampus C</span
+                ></label
+              >
+              <label class="post-location"
+                ><input
+                  class="sr-only"
+                  type="radio"
+                  name="location"
+                  value="Online / Remote"
+                /><span class="post-radio" aria-hidden="true"
+                  ><svg class="icon"><use href="#i-check" /></svg></span
+                ><span class="post-location-label"
+                  ><svg class="icon post-monitor" aria-hidden="true">
+                    <use href="#i-monitor" />
+                  </svg>
+                  Online / Remote</span
+                ></label
+              >
             </div>
           </fieldset>
 
           <div class="post-row">
             <div class="post-field">
               <label for="post-fee">Nominal Fee (Rp)</label>
-              <input class="post-control" id="post-fee" name="fee" type="text" inputmode="numeric" required autocomplete="off" placeholder="Contoh: 25.000" aria-describedby="post-fee-error">
+              <input
+                class="post-control"
+                id="post-fee"
+                name="fee"
+                type="text"
+                inputmode="numeric"
+                required
+                autocomplete="off"
+                placeholder="Contoh: 25.000"
+                aria-describedby="post-fee-error"
+              />
               <p class="post-error" id="post-fee-error" aria-live="polite"></p>
             </div>
             <div class="post-field">
               <label for="post-deadline">Tenggat Waktu (Deadline)</label>
               <div class="post-deadline">
-                <svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>
-                <input class="post-control" id="post-deadline" name="deadline" type="datetime-local" required aria-describedby="post-deadline-error">
-                <span class="post-date-placeholder" aria-hidden="true">dd/mm/yyyy, Jam --:--</span>
+                <svg class="icon" aria-hidden="true">
+                  <use href="#i-clock" />
+                </svg>
+                <input
+                  class="post-control"
+                  id="post-deadline"
+                  name="deadline"
+                  type="datetime-local"
+                  required
+                  aria-describedby="post-deadline-error"
+                />
+                <span class="post-date-placeholder" aria-hidden="true"
+                  >dd/mm/yyyy, Jam --:--</span
+                >
               </div>
-              <p class="post-error" id="post-deadline-error" aria-live="polite"></p>
+              <p
+                class="post-error"
+                id="post-deadline-error"
+                aria-live="polite"
+              ></p>
             </div>
           </div>
 
           <div class="post-field post-notes">
-            <label for="post-description">Deskripsi Detail &amp; Catatan Khusus</label>
-            <textarea class="post-control" id="post-description" name="description" rows="4" required maxlength="2000" placeholder="Jelaskan detail instruksi, kriteria hasil, atau spesifikasi tugas..." aria-describedby="post-description-error"></textarea>
-            <p class="post-error" id="post-description-error" aria-live="polite"></p>
-            <fieldset class="post-choices post-milestones" aria-describedby="post-milestones-hint">
+            <label for="post-description"
+              >Deskripsi Detail &amp; Catatan Khusus</label
+            >
+            <textarea
+              class="post-control"
+              id="post-description"
+              name="description"
+              rows="4"
+              required
+              maxlength="2000"
+              placeholder="Jelaskan detail instruksi, kriteria hasil, atau spesifikasi tugas..."
+              aria-describedby="post-description-error"
+            ></textarea>
+            <p
+              class="post-error"
+              id="post-description-error"
+              aria-live="polite"
+            ></p>
+            <fieldset
+              class="post-choices post-milestones"
+              aria-describedby="post-milestones-hint"
+            >
               <legend>Rincian Tahapan / Milestone Pekerjaan (Opsional)</legend>
-              <p id="post-milestones-hint">Tambahkan judul untuk setiap tahapan pekerjaan.</p>
+              <p id="post-milestones-hint"
+                >Tambahkan judul untuk setiap tahapan pekerjaan.</p
+              >
               <ol class="post-milestone-list" id="post-milestones"></ol>
-              <button class="button button--outline post-milestone-add" id="post-add-milestone" type="button">+ Tambah Tahapan</button>
+              <button
+                class="button button--outline post-milestone-add"
+                id="post-add-milestone"
+                type="button"
+                >+ Tambah Tahapan</button
+              >
               <template id="post-milestone-template">
                 <li>
                   <div class="post-milestone-row">
-                    <input class="post-control" name="milestones" type="text" maxlength="120" placeholder="Contoh: Bab 1 - Pendahuluan">
-                    <button class="button button--quiet post-milestone-remove" type="button" data-remove-milestone>×</button>
+                    <input
+                      class="post-control"
+                      name="milestones"
+                      type="text"
+                      maxlength="120"
+                      placeholder="Contoh: Bab 1 - Pendahuluan"
+                    />
+                    <button
+                      class="button button--quiet post-milestone-remove"
+                      type="button"
+                      data-remove-milestone
+                      >×</button
+                    >
                   </div>
                 </li>
               </template>
             </fieldset>
             <label class="post-dropzone" id="post-dropzone">
-              <input id="post-attachment" type="file" aria-describedby="post-filename post-attachment-error">
-              <svg class="icon" aria-hidden="true"><use href="#i-document"/></svg> Unggah foto/file pendukung (opsional)
+              <input
+                id="post-attachment"
+                type="file"
+                aria-describedby="post-filename post-attachment-error"
+              />
+              <svg class="icon" aria-hidden="true">
+                <use href="#i-document" />
+              </svg>
+              Unggah foto/file pendukung (opsional)
             </label>
-            <div class="post-file" id="post-file" hidden><span id="post-filename" role="status"></span><button class="market-link" id="remove-attachment" type="button">Hapus</button></div>
-            <p class="post-error" id="post-attachment-error" aria-live="polite"></p>
+            <div class="post-file" id="post-file" hidden
+              ><span id="post-filename" role="status"></span
+              ><button class="market-link" id="remove-attachment" type="button"
+                >Hapus</button
+              ></div
+            >
+            <p
+              class="post-error"
+              id="post-attachment-error"
+              aria-live="polite"
+            ></p>
           </div>
 
           <p class="post-error" id="post-save-error" role="alert"></p>
           <div class="post-actions">
             <a class="button button--quiet" href="./cari-tugas.html">Batal</a>
-            <button class="button button--hero" id="publish-task" type="submit" disabled>Publikasikan Tugas</button>
+            <button
+              class="button button--hero"
+              id="publish-task"
+              type="submit"
+              disabled
+              >Publikasikan Tugas</button
+            >
           </div>
-          <noscript><p>Aktifkan JavaScript untuk memublikasikan tugas demo.</p></noscript>
+          <noscript
+            ><p
+              >Aktifkan JavaScript untuk memublikasikan tugas demo.</p
+            ></noscript
+          >
         </form>
       </article>
     </main>
@@ -178,31 +538,95 @@
     <footer class="site-footer">
       <div class="container footer-columns">
         <div class="footer-brand">
-          <a class="brand" href="./index.html" aria-label="UNJ Suruh — Home"><img src="./unj-suruh.svg" width="104" height="79" alt="UNJ Suruh"></a>
-          <p>Platform micro-task &amp; errand services<br> khusus civitas akademika UNJ.</p>
+          <a class="brand" href="./index.html" aria-label="UNJ Suruh — Home"
+            ><img src="./unj-suruh.svg" width="104" height="79" alt="UNJ Suruh"
+          /></a>
+          <p
+            >Platform micro-task &amp; errand services<br />
+            khusus civitas akademika UNJ.</p
+          >
         </div>
-        <nav aria-labelledby="footer-menu"><h2 id="footer-menu">Menu</h2><ul><li><a href="./index.html">Home</a></li><li><a href="./cari-tugas.html">Cari Tugas</a></li><li><a href="./index.html#leaderboard">Leaderboard</a></li><li><a href="./post-tugas.html">Post Tugas</a></li></ul></nav>
-        <nav aria-labelledby="footer-help"><h2 id="footer-help">Bantuan</h2><ul><li><a href="./cari-tugas.html#cara-kerja">Cara Kerja</a></li><li><button type="button" data-panel="faq">FAQ</button></li><li><button type="button" data-panel="terms">Syarat &amp; Ketentuan</button></li><li><button type="button" data-panel="privacy">Kebijakan Privasi</button></li></ul></nav>
-        <div><h2>Kontak Kampus</h2><address><a href="mailto:support@unjsuruh.ac.id">support@unjsuruh.ac.id</a><p>Kampus A Universitas Negeri Jakarta<br>Rawamangun, Jakarta Timur</p></address></div>
+        <nav aria-labelledby="footer-menu"
+          ><h2 id="footer-menu">Menu</h2
+          ><ul
+            ><li><a href="./index.html">Home</a></li
+            ><li><a href="./cari-tugas.html">Cari Tugas</a></li
+            ><li><a href="./index.html#leaderboard">Leaderboard</a></li
+            ><li><a href="./post-tugas.html">Post Tugas</a></li></ul
+          ></nav
+        >
+        <nav aria-labelledby="footer-help"
+          ><h2 id="footer-help">Bantuan</h2
+          ><ul
+            ><li><a href="./cari-tugas.html#cara-kerja">Cara Kerja</a></li
+            ><li><button type="button" data-panel="faq">FAQ</button></li
+            ><li
+              ><button type="button" data-panel="terms"
+                >Syarat &amp; Ketentuan</button
+              ></li
+            ><li
+              ><button type="button" data-panel="privacy"
+                >Kebijakan Privasi</button
+              ></li
+            ></ul
+          ></nav
+        >
+        <div
+          ><h2>Kontak Kampus</h2
+          ><address
+            ><a href="mailto:support@unjsuruh.ac.id">support@unjsuruh.ac.id</a
+            ><p
+              >Kampus A Universitas Negeri Jakarta<br />Rawamangun, Jakarta
+              Timur</p
+            ></address
+          ></div
+        >
       </div>
       <p class="copyright">&copy; 2026 UNJ Suruh. All rights reserved.</p>
     </footer>
 
-    <dialog class="modal" id="market-dialog" aria-labelledby="dialog-title" aria-describedby="dialog-description">
+    <dialog
+      class="modal"
+      id="market-dialog"
+      aria-labelledby="dialog-title"
+      aria-describedby="dialog-description"
+    >
       <div class="modal-inner">
-        <button class="modal-close" type="button" aria-label="Tutup dialog" data-close><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
-        <h2 id="dialog-title"></h2><p id="dialog-description"></p><div id="dialog-content"></div>
+        <button
+          class="modal-close"
+          type="button"
+          aria-label="Tutup dialog"
+          data-close
+          ><svg class="icon" aria-hidden="true"><use href="#i-close" /></svg
+        ></button>
+        <h2 id="dialog-title"></h2><p id="dialog-description"></p
+        ><div id="dialog-content"></div>
       </div>
     </dialog>
     <div class="toast" id="market-toast" role="status"></div>
 
-    <dialog class="modal post-confirmation" id="post-confirmation" aria-labelledby="post-success-title" aria-describedby="post-success-description">
+    <dialog
+      class="modal post-confirmation"
+      id="post-confirmation"
+      aria-labelledby="post-success-title"
+      aria-describedby="post-success-description"
+    >
       <div class="modal-inner">
-        <span class="post-success-icon"><svg class="icon" aria-hidden="true"><use href="#i-check-circle"/></svg></span>
+        <span class="post-success-icon"
+          ><svg class="icon" aria-hidden="true">
+            <use href="#i-check-circle" /></svg
+        ></span>
         <span class="post-escrow-badge">Escrow UNJ Suruh</span>
         <h2 id="post-success-title">Tugas berhasil dipublikasikan!</h2>
-        <p id="post-success-description">Postinganmu sudah muncul di Cari Tugas. Ini simulasi escrow; tidak ada dana yang ditahan atau ditransfer.</p>
-        <form class="modal-actions" method="dialog"><button class="button button--hero" autofocus>Lihat Daftar Tugas</button></form>
+        <p id="post-success-description"
+          >Postinganmu sudah muncul di Cari Tugas. Ini simulasi escrow; tidak
+          ada dana yang ditahan atau ditransfer.</p
+        >
+        <form class="modal-actions" method="dialog"
+          ><button class="button button--hero" autofocus
+            >Lihat Daftar Tugas</button
+          ></form
+        >
       </div>
     </dialog>
   </body>

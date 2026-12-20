@@ -4,21 +4,31 @@
   padding-block: clamp(2.5rem, 4.8vw, 6rem);
 }
 
-.login-brand-content { width: 100%; max-width: 43rem; text-align: center; }
-.login-brand-content .registration-brand { margin: 0 auto; }
+.login-brand-content {
+  width: 100%;
+  max-width: 43rem;
+  text-align: center;
+}
+.login-brand-content .registration-brand {
+  margin: 0 auto;
+}
 .login-brand-content .registration-intro {
   margin-block: clamp(1.75rem, 3.35vw, 4rem) clamp(1.5rem, 2.1vw, 2.5rem);
 }
-.login-brand-content .registration-intro h2 { max-width: none; }
-.login-brand-content .registration-intro p { font-size: clamp(1rem, 1.15vw, 1.375rem); }
+.login-brand-content .registration-intro h2 {
+  max-width: none;
+}
+.login-brand-content .registration-intro p {
+  font-size: clamp(1rem, 1.15vw, 1.375rem);
+}
 .login-brand-content .registration-benefits {
   max-width: 39.375rem;
-  gap: clamp(.85rem, 1.4vw, 1.65rem);
+  gap: clamp(0.85rem, 1.4vw, 1.65rem);
   margin-inline: auto;
   text-align: start;
 }
 .login-brand-content .registration-benefit {
-  gap: clamp(.8rem, 1.4vw, 1.65rem);
+  gap: clamp(0.8rem, 1.4vw, 1.65rem);
   min-height: clamp(5rem, 7.9vw, 9.4rem);
   padding: clamp(1rem, 1.66vw, 2rem);
 }
@@ -28,7 +38,7 @@
 }
 
 .login-card {
-  --registration-label-size: clamp(.875rem, 1vw, 1rem);
+  --registration-label-size: clamp(0.875rem, 1vw, 1rem);
   width: min(100%, 27.5rem);
   padding: clamp(1.25rem, 3.3vw, 3rem);
   border: 1px solid var(--border);
@@ -36,42 +46,69 @@
   background: var(--paper);
   box-shadow: var(--shadow-raised);
 }
-.login-card .registration-heading { margin-bottom: clamp(1.5rem, 2.15vw, 2.5rem); }
-.login-card .registration-heading h1 { font-size: clamp(1.65rem, 1.75vw, 2rem); }
-.login-form { gap: clamp(1.2rem, 1.45vw, 1.6rem); }
-.login-password-control { position: relative; }
-.login-password-control input { padding-inline-end: 3rem; }
-.login-password-control input::-ms-reveal { display: none; }
+.login-card .registration-heading {
+  margin-bottom: clamp(1.5rem, 2.15vw, 2.5rem);
+}
+.login-card .registration-heading h1 {
+  font-size: clamp(1.65rem, 1.75vw, 2rem);
+}
+.login-form {
+  gap: clamp(1.2rem, 1.45vw, 1.6rem);
+}
+.login-password-control {
+  position: relative;
+}
+.login-password-control input {
+  padding-inline-end: 3rem;
+}
+.login-password-control input::-ms-reveal {
+  display: none;
+}
 .login-password-toggle {
   position: absolute;
   inset-block: 0;
-  inset-inline-end: .2rem;
+  inset-inline-end: 0.2rem;
   display: grid;
   place-items: center;
   width: 2.7rem;
   border: 0;
-  border-radius: .65rem;
+  border-radius: 0.65rem;
   padding: 0;
   background: transparent;
   color: var(--subtle);
   font-size: 1.25rem;
 }
-.login-password-toggle:hover, .login-password-toggle[aria-pressed='true'] { color: var(--teal-text); }
-.login-password-toggle:focus-visible { outline-offset: -3px; }
-.login-eye-slash { visibility: hidden; }
-.login-password-toggle[aria-pressed='true'] .login-eye-slash { visibility: visible; }
+.login-password-toggle:hover,
+.login-password-toggle[aria-pressed="true"] {
+  color: var(--teal-text);
+}
+.login-password-toggle:focus-visible {
+  outline-offset: -3px;
+}
+.login-eye-slash {
+  visibility: hidden;
+}
+.login-password-toggle[aria-pressed="true"] .login-eye-slash {
+  visibility: visible;
+}
 
 .login-help {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
-  gap: .65rem;
-  margin-block: clamp(.2rem, .55vw, .7rem);
+  gap: 0.65rem;
+  margin-block: clamp(0.2rem, 0.55vw, 0.7rem);
   font-size: var(--registration-label-size);
 }
-.login-remember { align-items: center; gap: .5rem; color: var(--subtle); }
-.login-remember input:not(:checked) { border-color: var(--border); }
+.login-remember {
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--subtle);
+}
+.login-remember input:not(:checked) {
+  border-color: var(--border);
+}
 .login-link {
   padding: 0;
   border: 0;
@@ -79,7 +116,11 @@
   color: var(--teal-text);
   font-weight: 700;
 }
-.login-link:hover { color: var(--teal-dark); text-decoration: underline; text-underline-offset: .16em; }
+.login-link:hover {
+  color: var(--teal-dark);
+  text-decoration: underline;
+  text-underline-offset: 0.16em;
+}
 .login-card-footer {
   margin-top: clamp(1.5rem, 2.2vw, 2.6rem);
   color: var(--subtle);
@@ -87,17 +128,25 @@
   text-align: center;
 }
 
-.login-reset :is(#reset-description, .registration-form, #reset-confirmation) { margin-top: 1rem; }
-.login-reset #reset-description { color: var(--muted); }
-.login-reset .modal-actions { flex-wrap: wrap; }
+.login-reset :is(#reset-description, .registration-form, #reset-confirmation) {
+  margin-top: 1rem;
+}
+.login-reset #reset-description {
+  color: var(--muted);
+}
+.login-reset .modal-actions {
+  flex-wrap: wrap;
+}
 .login-reset-message {
   margin-bottom: 1.2rem;
-  padding: .85rem 1rem;
-  border-radius: .65rem;
+  padding: 0.85rem 1rem;
+  border-radius: 0.65rem;
   background: var(--mint);
   color: var(--teal-dark);
 }
 
 @media (max-width: 54rem) {
-  .login-page > .registration-panel { padding-block: 2.25rem 2.75rem; }
+  .login-page > .registration-panel {
+    padding-block: 2.25rem 2.75rem;
+  }
 }

@@ -1,91 +1,269 @@
 <!doctype html>
 <html lang="id">
   <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Kenali Ahmad Fadhlan, lihat pencapaian dan ulasannya di UNJ Suruh.">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Kenali Ahmad Fadhlan, lihat pencapaian dan ulasannya di UNJ Suruh."
+    />
     <title>Ahmad Fadhlan — UNJ Suruh</title>
-    <link rel="icon" href="./unj-suruh.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="./style.css">
-    <link rel="stylesheet" href="./cari-tugas.css">
-    <link rel="stylesheet" href="./detail-tugas.css">
-    <link rel="stylesheet" href="./profil.css">
+    <link rel="icon" href="./unj-suruh.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="./cari-tugas.css" />
+    <link rel="stylesheet" href="./detail-tugas.css" />
+    <link rel="stylesheet" href="./profil.css" />
     <script src="./market-shell.js" defer></script>
     <script src="./profil.js" defer></script>
   </head>
   <body>
-    <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></symbol>
-      <symbol id="i-bell" viewBox="0 0 24 24"><path d="M18 8a6 6 0 1 0-12 0c0 6-2.5 7.5-3 9h18c-.5-1.5-3-3-3-9m-8 12a2 2 0 0 0 4 0"/></symbol>
-      <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m7 9 5 5 5-5"/></symbol>
-      <symbol id="i-chat" viewBox="0 0 24 24"><path d="M20 11.5a8 8 0 0 1-8 8 8.5 8.5 0 0 1-3.6-.8L4 20l1.1-4.1A8 8 0 1 1 20 11.5Z"/></symbol>
-      <symbol id="i-wallet" viewBox="0 0 24 24"><rect x="4" y="6" width="15" height="14" rx="2"/><path d="M4 8V5a2 2 0 0 1 2-2h10m3 8h-4a2 2 0 0 0 0 4h4"/></symbol>
-      <symbol id="i-check-circle" viewBox="0 0 24 24"><path d="M20 10a8 8 0 1 1-4-5m-8 7 3 3 8-9"/></symbol>
-      <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4 10-10"/></symbol>
-      <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="7" r="3.5"/><path d="M5 21v-3a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4v3"/></symbol>
-      <symbol id="i-file" viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zM14 3v6h5M8 12h8m-8 4h8"/></symbol>
-      <symbol id="i-settings" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="m9 3-.7 2.7-2 .9-2.4-.9-1.8 3 2 1.8v2.9l-2 1.8 1.8 3 2.5-.9 2 .9.6 2.8h4l.7-2.8 2-.9 2.4.9 1.8-3-2-1.8v-2.9l2-1.8-1.8-3-2.4.9-2-.9L13 3Z"/></symbol>
-      <symbol id="i-exit" viewBox="0 0 24 24"><path d="M9 4H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h4m6-13 5 5-5 5m5-5H8"/></symbol>
-      <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2"/></symbol>
-      <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 3 6.4 7 .9-5.1 5 .9 7-5.8-3.4-5.8 3.4.9-7L2 9.3l7-.9Z"/></symbol>
-      <symbol id="i-bolt" viewBox="0 0 24 24"><path d="m13 2-9 12h7l-1 8 10-12h-7l1-8z"/></symbol>
-      <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
-      <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 2c2 2 6.2 3.6 9 4v5c0 5.3-4 9-9 11-5-2-9-5.7-9-11V6c2.8-.4 7-2 9-4z"/></symbol>
-      <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></symbol>
-      <symbol id="i-cap" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5-10-5zm4 2v5c3.5 2.7 8.5 2.7 12 0v-5m4-2v6"/></symbol>
-      <symbol id="i-smile" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 14a4.5 4.5 0 0 0 8 0m-7-5h.01m6 0h.01"/></symbol>
-      <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v2"/></symbol>
+    <svg
+      class="icon-library"
+      xmlns="http://www.w3.org/2000/svg"
+      aria-hidden="true"
+    >
+      <symbol id="i-search" viewBox="0 0 24 24">
+        <circle cx="10.5" cy="10.5" r="6.5" />
+        <path d="m16 16 4 4" />
+      </symbol>
+      <symbol id="i-bell" viewBox="0 0 24 24">
+        <path
+          d="M18 8a6 6 0 1 0-12 0c0 6-2.5 7.5-3 9h18c-.5-1.5-3-3-3-9m-8 12a2 2 0 0 0 4 0"
+        />
+      </symbol>
+      <symbol id="i-chevron" viewBox="0 0 24 24">
+        <path d="m7 9 5 5 5-5" />
+      </symbol>
+      <symbol id="i-chat" viewBox="0 0 24 24">
+        <path
+          d="M20 11.5a8 8 0 0 1-8 8 8.5 8.5 0 0 1-3.6-.8L4 20l1.1-4.1A8 8 0 1 1 20 11.5Z"
+        />
+      </symbol>
+      <symbol id="i-wallet" viewBox="0 0 24 24">
+        <rect x="4" y="6" width="15" height="14" rx="2" />
+        <path d="M4 8V5a2 2 0 0 1 2-2h10m3 8h-4a2 2 0 0 0 0 4h4" />
+      </symbol>
+      <symbol id="i-check-circle" viewBox="0 0 24 24">
+        <path d="M20 10a8 8 0 1 1-4-5m-8 7 3 3 8-9" />
+      </symbol>
+      <symbol id="i-check" viewBox="0 0 24 24">
+        <path d="m5 12 4 4 10-10" />
+      </symbol>
+      <symbol id="i-user" viewBox="0 0 24 24">
+        <circle cx="12" cy="7" r="3.5" />
+        <path d="M5 21v-3a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4v3" />
+      </symbol>
+      <symbol id="i-file" viewBox="0 0 24 24">
+        <path
+          d="M6 3h8l5 5v13H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zM14 3v6h5M8 12h8m-8 4h8"
+        />
+      </symbol>
+      <symbol id="i-settings" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="3" />
+        <path
+          d="m9 3-.7 2.7-2 .9-2.4-.9-1.8 3 2 1.8v2.9l-2 1.8 1.8 3 2.5-.9 2 .9.6 2.8h4l.7-2.8 2-.9 2.4.9 1.8-3-2-1.8v-2.9l2-1.8-1.8-3-2.4.9-2-.9L13 3Z"
+        />
+      </symbol>
+      <symbol id="i-exit" viewBox="0 0 24 24">
+        <path d="M9 4H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h4m6-13 5 5-5 5m5-5H8" />
+      </symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="8" />
+        <path d="M12 7v5l3 2" />
+      </symbol>
+      <symbol id="i-star" viewBox="0 0 24 24">
+        <path d="m12 2 3 6.4 7 .9-5.1 5 .9 7-5.8-3.4-5.8 3.4.9-7L2 9.3l7-.9Z" />
+      </symbol>
+      <symbol id="i-bolt" viewBox="0 0 24 24">
+        <path d="m13 2-9 12h7l-1 8 10-12h-7l1-8z" />
+      </symbol>
+      <symbol id="i-close" viewBox="0 0 24 24">
+        <path d="m6 6 12 12M18 6 6 18" />
+      </symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24">
+        <path
+          d="M12 2c2 2 6.2 3.6 9 4v5c0 5.3-4 9-9 11-5-2-9-5.7-9-11V6c2.8-.4 7-2 9-4z"
+        />
+      </symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24">
+        <rect x="3" y="5" width="18" height="14" rx="2" />
+        <path d="m4 7 8 6 8-6" />
+      </symbol>
+      <symbol id="i-cap" viewBox="0 0 24 24">
+        <path
+          d="m2 9 10-5 10 5-10 5-10-5zm4 2v5c3.5 2.7 8.5 2.7 12 0v-5m4-2v6"
+        />
+      </symbol>
+      <symbol id="i-smile" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9" />
+        <path d="M8 14a4.5 4.5 0 0 0 8 0m-7-5h.01m6 0h.01" />
+      </symbol>
+      <symbol id="i-lock" viewBox="0 0 24 24">
+        <rect x="5" y="10" width="14" height="11" rx="2" />
+        <path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v2" />
+      </symbol>
     </svg>
     <a class="skip-link" href="#root">Lewati ke konten</a>
     <header class="site-header market-header">
       <div class="navbar">
-        <a class="brand" href="./index.html" aria-label="UNJ Suruh — Home"><img src="./unj-suruh.svg" width="72" height="55" alt="UNJ Suruh"></a>
+        <a class="brand" href="./index.html" aria-label="UNJ Suruh — Home"
+          ><img src="./unj-suruh.svg" width="72" height="55" alt="UNJ Suruh"
+        /></a>
         <nav class="primary-nav" aria-label="Navigasi utama">
           <a href="./index.html">Home</a>
           <a href="./cari-tugas.html">Cari Tugas</a>
           <a href="./leaderboard.html">Leaderboard</a>
         </nav>
-        <form class="search" id="nav-search" action="./cari-tugas.html" role="search" aria-label="Pencarian navigasi">
+        <form
+          class="search"
+          id="nav-search"
+          action="./cari-tugas.html"
+          role="search"
+          aria-label="Pencarian navigasi"
+        >
           <label class="sr-only" for="nav-query">Cari tugas atau jasa</label>
-          <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
-          <input id="nav-query" name="q" type="search" placeholder="Cari tugas atau jasa..." autocomplete="off">
+          <svg class="icon" aria-hidden="true"><use href="#i-search" /></svg>
+          <input
+            id="nav-query"
+            name="q"
+            type="search"
+            placeholder="Cari tugas atau jasa..."
+            autocomplete="off"
+          />
         </form>
         <div class="nav-actions market-nav-actions">
           <a class="button button--hero" href="./post-tugas.html">Post Tugas</a>
-          <button class="market-bell" type="button" data-popover="market-notifications" aria-expanded="false" aria-controls="market-notifications" aria-label="Notifikasi, 2 belum dibaca">
-            <svg class="icon" aria-hidden="true"><use href="#i-bell"/></svg><span class="bell-dot" aria-hidden="true"></span>
+          <button
+            class="market-bell"
+            type="button"
+            data-popover="market-notifications"
+            aria-expanded="false"
+            aria-controls="market-notifications"
+            aria-label="Notifikasi, 2 belum dibaca"
+          >
+            <svg class="icon" aria-hidden="true"><use href="#i-bell" /></svg
+            ><span class="bell-dot" aria-hidden="true"></span>
           </button>
-          <section class="market-popover notification-popover" id="market-notifications" aria-labelledby="notifications-heading" hidden>
-            <header class="notification-heading"><h2 id="notifications-heading">Notifikasi</h2><button class="market-link" id="mark-read" type="button">Tandai dibaca</button></header>
+          <section
+            class="market-popover notification-popover"
+            id="market-notifications"
+            aria-labelledby="notifications-heading"
+            hidden
+          >
+            <header class="notification-heading"
+              ><h2 id="notifications-heading">Notifikasi</h2
+              ><button class="market-link" id="mark-read" type="button"
+                >Tandai dibaca</button
+              ></header
+            >
             <ul class="notification-list card-list" id="notification-items">
               <li class="notification-row is-unread">
-                <span class="notification-icon"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg></span>
-                <div><p><strong>Ahmad F.</strong> mengirim pesan: 'Kertasnya mau diprint warna?'</p><span class="notification-time">5 menit lalu <span class="unread-dot" aria-hidden="true"></span><span class="sr-only unread-label">Belum dibaca</span></span></div>
+                <span class="notification-icon"
+                  ><svg class="icon" aria-hidden="true">
+                    <use href="#i-chat" /></svg
+                ></span>
+                <div
+                  ><p
+                    ><strong>Ahmad F.</strong> mengirim pesan: 'Kertasnya mau
+                    diprint warna?'</p
+                  ><span class="notification-time"
+                    >5 menit lalu
+                    <span class="unread-dot" aria-hidden="true"></span
+                    ><span class="sr-only unread-label"
+                      >Belum dibaca</span
+                    ></span
+                  ></div
+                >
               </li>
               <li class="notification-row is-unread notification-row--wallet">
-                <span class="notification-icon"><svg class="icon" aria-hidden="true"><use href="#i-wallet"/></svg></span>
-                <div><p>Status Escrow: DP 50% berhasil diamankan oleh sistem.</p><span class="notification-time">1 jam lalu <span class="unread-dot" aria-hidden="true"></span><span class="sr-only unread-label">Belum dibaca</span></span></div>
+                <span class="notification-icon"
+                  ><svg class="icon" aria-hidden="true">
+                    <use href="#i-wallet" /></svg
+                ></span>
+                <div
+                  ><p>Status Escrow: DP 50% berhasil diamankan oleh sistem.</p
+                  ><span class="notification-time"
+                    >1 jam lalu
+                    <span class="unread-dot" aria-hidden="true"></span
+                    ><span class="sr-only unread-label"
+                      >Belum dibaca</span
+                    ></span
+                  ></div
+                >
               </li>
               <li class="notification-row notification-row--read">
-                <span class="notification-icon"><svg class="icon" aria-hidden="true"><use href="#i-check-circle"/></svg></span>
-                <div><p>Status Escrow: Dana telah ditransfer ke Volunteer</p><span class="notification-time">Baru Saja</span></div>
+                <span class="notification-icon"
+                  ><svg class="icon" aria-hidden="true">
+                    <use href="#i-check-circle" /></svg
+                ></span>
+                <div
+                  ><p>Status Escrow: Dana telah ditransfer ke Volunteer</p
+                  ><span class="notification-time">Baru Saja</span></div
+                >
               </li>
             </ul>
-            <footer class="notification-footer"><button class="market-link" type="button" data-panel="notifications">Lihat Semua Notifikasi</button></footer>
+            <footer class="notification-footer"
+              ><button
+                class="market-link"
+                type="button"
+                data-panel="notifications"
+                >Lihat Semua Notifikasi</button
+              ></footer
+            >
           </section>
-          <button class="market-profile" type="button" data-popover="market-profile" aria-expanded="false" aria-controls="market-profile" aria-label="Menu profil Ahmad Fadhlan">
-            <span class="avatar avatar--account" aria-hidden="true">AF</span><svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg>
+          <button
+            class="market-profile"
+            type="button"
+            data-popover="market-profile"
+            aria-expanded="false"
+            aria-controls="market-profile"
+            aria-label="Menu profil Ahmad Fadhlan"
+          >
+            <span class="avatar avatar--account" aria-hidden="true">AF</span
+            ><svg class="icon" aria-hidden="true">
+              <use href="#i-chevron" />
+            </svg>
           </button>
-          <section class="market-popover profile-popover" id="market-profile" aria-labelledby="profile-heading" hidden>
+          <section
+            class="market-popover profile-popover"
+            id="market-profile"
+            aria-labelledby="profile-heading"
+            hidden
+          >
             <a class="profile-heading" href="profil.html">
               <span class="avatar avatar--account" aria-hidden="true">AF</span>
-              <div><h2 id="profile-heading">Ahmad Fadhlan</h2><p class="profile-nim">1512XXXXXX</p><span class="verified-pill"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Mahasiswa UNJ Verified</span></div>
+              <div
+                ><h2 id="profile-heading">Ahmad Fadhlan</h2
+                ><p class="profile-nim">1512XXXXXX</p
+                ><span class="verified-pill"
+                  ><svg class="icon" aria-hidden="true">
+                    <use href="#i-check" />
+                  </svg>
+                  Mahasiswa UNJ Verified</span
+                ></div
+              >
             </a>
-            <div class="profile-wallet"><span>Saldo UNJ Suruh</span><strong>Rp 125.000</strong></div>
+            <div class="profile-wallet"
+              ><span>Saldo UNJ Suruh</span><strong>Rp 125.000</strong></div
+            >
             <ul class="card-list profile-links">
-              <li><a href="profil.html" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#i-user"/></svg> Profil Saya</a></li>
+              <li
+                ><a href="profil.html" aria-current="page"
+                  ><svg class="icon" aria-hidden="true">
+                    <use href="#i-user" />
+                  </svg>
+                  Profil Saya</a
+                ></li
+              >
             </ul>
-            <footer class="profile-footer"><a href="login.html" class="logout-btn" id="market-logout"><svg class="icon" aria-hidden="true"><use href="#i-exit"/></svg> Keluar (Log Out)</a></footer>
+            <footer class="profile-footer"
+              ><a href="login.html" class="logout-btn" id="market-logout"
+                ><svg class="icon" aria-hidden="true">
+                  <use href="#i-exit" />
+                </svg>
+                Keluar (Log Out)</a
+              ></footer
+            >
           </section>
         </div>
       </div>
@@ -93,90 +271,369 @@
 
     <main class="market-main profil-page" id="root" tabindex="-1">
       <div class="profil-layout">
-        <section class="card-surface profil-card profil-summary" aria-labelledby="profil-name">
+        <section
+          class="card-surface profil-card profil-summary"
+          aria-labelledby="profil-name"
+        >
           <header class="profil-person">
             <div class="profil-avatar-wrap">
-              <span class="avatar avatar--account profil-avatar" aria-hidden="true">AF</span>
-              <span class="profil-verified"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span class="sr-only">Mahasiswa terverifikasi</span></span>
+              <span
+                class="avatar avatar--account profil-avatar"
+                aria-hidden="true"
+                >AF</span
+              >
+              <span class="profil-verified"
+                ><svg class="icon" aria-hidden="true">
+                  <use href="#i-check" /></svg
+                ><span class="sr-only">Mahasiswa terverifikasi</span></span
+              >
             </div>
             <h1 id="profil-name">Ahmad Fadhlan</h1>
-            <p>Mahasiswa UNJ · Bergabung <time datetime="2026-08">Agu 2026</time></p>
+            <p
+              >Mahasiswa UNJ · Bergabung
+              <time datetime="2026-08">Agu 2026</time></p
+            >
           </header>
 
-          <dl class="profil-numbers profil-ratings" aria-label="Rating berdasarkan peran">
-            <div><dt>Volunteer (28)</dt><dd class="profil-score"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg> 4.8</dd></div>
-            <div><dt>Client (12)</dt><dd class="profil-score"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg> 4.8</dd></div>
+          <dl
+            class="profil-numbers profil-ratings"
+            aria-label="Rating berdasarkan peran"
+          >
+            <div
+              ><dt>Volunteer (28)</dt
+              ><dd class="profil-score"
+                ><svg class="icon" aria-hidden="true">
+                  <use href="#i-star" />
+                </svg>
+                4.8</dd
+              ></div
+            >
+            <div
+              ><dt>Client (12)</dt
+              ><dd class="profil-score"
+                ><svg class="icon" aria-hidden="true">
+                  <use href="#i-star" />
+                </svg>
+                4.8</dd
+              ></div
+            >
           </dl>
           <dl class="profil-numbers profil-stats" aria-label="Statistik tugas">
             <div><dt>Tugas Selesai</dt><dd>31</dd></div>
             <div><dt>Diposting</dt><dd>15</dd></div>
-            <div><dt>Leaderboard</dt><dd><a class="market-link" href="./leaderboard.html" aria-label="Peringkat 6 di Leaderboard minggu ini">#6</a></dd></div>
+            <div
+              ><dt>Leaderboard</dt
+              ><dd
+                ><a
+                  class="market-link"
+                  href="./leaderboard.html"
+                  aria-label="Peringkat 6 di Leaderboard minggu ini"
+                  >#6</a
+                ></dd
+              ></div
+            >
           </dl>
           <ul class="card-list profil-facts">
-            <li><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg><div>ahmad@mhs.unj.ac.id <span class="verified-pill">Terverifikasi</span></div></li>
-            <li><svg class="icon" aria-hidden="true"><use href="#i-cap"/></svg><span>FT · Teknik Elektro</span></li>
+            <li
+              ><svg class="icon" aria-hidden="true"><use href="#i-mail" /></svg
+              ><div
+                >ahmad@mhs.unj.ac.id
+                <span class="verified-pill">Terverifikasi</span></div
+              ></li
+            >
+            <li
+              ><svg class="icon" aria-hidden="true"><use href="#i-cap" /></svg
+              ><span>FT · Teknik Elektro</span></li
+            >
           </ul>
-          <button class="button button--solid profil-chat-trigger" type="button" id="profil-chat-trigger" aria-haspopup="dialog"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg> Chat</button>
+          <button
+            class="button button--solid profil-chat-trigger"
+            type="button"
+            id="profil-chat-trigger"
+            aria-haspopup="dialog"
+            ><svg class="icon" aria-hidden="true"><use href="#i-chat" /></svg>
+            Chat</button
+          >
         </section>
 
         <div class="profil-main">
-          <section class="card-surface profil-card" aria-labelledby="profil-about">
+          <section
+            class="card-surface profil-card"
+            aria-labelledby="profil-about"
+          >
             <h2 id="profil-about">Tentang Saya</h2>
-            <p class="profil-bio">Mahasiswa Teknik Elektro semester 5 yang aktif membantu urusan print, antar dokumen, dan tugas ringan di area Kampus A &amp; B. Respon cepat dan selalu kabari progres.</p>
+            <p class="profil-bio"
+              >Mahasiswa Teknik Elektro semester 5 yang aktif membantu urusan
+              print, antar dokumen, dan tugas ringan di area Kampus A &amp; B.
+              Respon cepat dan selalu kabari progres.</p
+            >
             <ul class="card-list profil-chips" aria-label="Keahlian">
-              <li>Print &amp; Antar</li><li>Titip Beli</li><li>Ketik &amp; Edit</li><li>Olah Data</li>
+              <li>Print &amp; Antar</li
+              ><li>Titip Beli</li
+              ><li>Ketik &amp; Edit</li
+              ><li>Olah Data</li>
             </ul>
           </section>
 
-          <section class="card-surface profil-card" aria-labelledby="profil-achievements">
-            <header class="profil-card-heading"><h2 id="profil-achievements">Pencapaian</h2><p>7 dari 8 lencana</p></header>
+          <section
+            class="card-surface profil-card"
+            aria-labelledby="profil-achievements"
+          >
+            <header class="profil-card-heading"
+              ><h2 id="profil-achievements">Pencapaian</h2
+              ><p>7 dari 8 lencana</p></header
+            >
             <div class="profil-badge-group">
               <h3 id="profil-volunteer-badges">Sebagai Volunteer</h3>
-              <ul class="card-list profil-badges" aria-labelledby="profil-volunteer-badges">
-                <li><button type="button" aria-pressed="false" data-criterion="Selesaikan satu tugas dalam waktu kurang dari 30 menit."><svg class="icon" aria-hidden="true"><use href="#i-bolt"/></svg><span>Si Paling Cepat</span><small>&lt; 30 menit</small></button></li>
-                <li><button type="button" aria-pressed="false" data-criterion="Dapatkan 20 ulasan bintang lima dari client."><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><span>Bintang 5</span><small>20 ulasan</small></button></li>
-                <li><button type="button" aria-pressed="false" data-criterion="Selesaikan 30 tugas tanpa keluhan."><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg><span>Terpercaya</span><small>30 tugas</small></button></li>
-                <li><button type="button" aria-pressed="false" data-criterion="Selesaikan 98% tugas sebelum tenggat."><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg><span>Tepat Waktu</span><small>98%</small></button></li>
+              <ul
+                class="card-list profil-badges"
+                aria-labelledby="profil-volunteer-badges"
+              >
+                <li
+                  ><button
+                    type="button"
+                    aria-pressed="false"
+                    data-criterion="Selesaikan satu tugas dalam waktu kurang dari 30 menit."
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#i-bolt" /></svg
+                    ><span>Si Paling Cepat</span
+                    ><small>&lt; 30 menit</small></button
+                  ></li
+                >
+                <li
+                  ><button
+                    type="button"
+                    aria-pressed="false"
+                    data-criterion="Dapatkan 20 ulasan bintang lima dari client."
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#i-star" /></svg
+                    ><span>Bintang 5</span><small>20 ulasan</small></button
+                  ></li
+                >
+                <li
+                  ><button
+                    type="button"
+                    aria-pressed="false"
+                    data-criterion="Selesaikan 30 tugas tanpa keluhan."
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#i-shield" /></svg
+                    ><span>Terpercaya</span><small>30 tugas</small></button
+                  ></li
+                >
+                <li
+                  ><button
+                    type="button"
+                    aria-pressed="false"
+                    data-criterion="Selesaikan 98% tugas sebelum tenggat."
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#i-clock" /></svg
+                    ><span>Tepat Waktu</span><small>98%</small></button
+                  ></li
+                >
               </ul>
             </div>
             <div class="profil-badge-group">
               <h3 id="profil-client-badges">Sebagai Client</h3>
-              <ul class="card-list profil-badges" aria-labelledby="profil-client-badges">
-                <li><button type="button" aria-pressed="false" data-criterion="Dapatkan ulasan puas dari 10 volunteer."><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Client Amanah</span><small>10 puas</small></button></li>
-                <li><button type="button" aria-pressed="false" data-criterion="Berikan brief dengan instruksi yang lengkap dan jelas."><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg><span>Brief Jelas</span></button></li>
-                <li><button type="button" aria-pressed="false" data-criterion="Dapatkan pujian dari volunteer karena berkomunikasi dengan ramah dan sopan."><svg class="icon" aria-hidden="true"><use href="#i-smile"/></svg><span>Ramah &amp; Sopan</span></button></li>
-                <li><button class="profil-badge-locked" type="button" aria-pressed="false" data-criterion="Belum terbuka. Posting 50 tugas untuk mendapat lencana ini."><svg class="icon" aria-hidden="true"><use href="#i-lock"/></svg><span>Client Legenda</span><small>50 posting</small><span class="sr-only">Belum terbuka</span></button></li>
+              <ul
+                class="card-list profil-badges"
+                aria-labelledby="profil-client-badges"
+              >
+                <li
+                  ><button
+                    type="button"
+                    aria-pressed="false"
+                    data-criterion="Dapatkan ulasan puas dari 10 volunteer."
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#i-check" /></svg
+                    ><span>Client Amanah</span><small>10 puas</small></button
+                  ></li
+                >
+                <li
+                  ><button
+                    type="button"
+                    aria-pressed="false"
+                    data-criterion="Berikan brief dengan instruksi yang lengkap dan jelas."
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#i-file" /></svg
+                    ><span>Brief Jelas</span></button
+                  ></li
+                >
+                <li
+                  ><button
+                    type="button"
+                    aria-pressed="false"
+                    data-criterion="Dapatkan pujian dari volunteer karena berkomunikasi dengan ramah dan sopan."
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#i-smile" /></svg
+                    ><span>Ramah &amp; Sopan</span></button
+                  ></li
+                >
+                <li
+                  ><button
+                    class="profil-badge-locked"
+                    type="button"
+                    aria-pressed="false"
+                    data-criterion="Belum terbuka. Posting 50 tugas untuk mendapat lencana ini."
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#i-lock" /></svg
+                    ><span>Client Legenda</span><small>50 posting</small
+                    ><span class="sr-only">Belum terbuka</span></button
+                  ></li
+                >
               </ul>
             </div>
-            <p class="profil-badge-detail" id="profil-badge-detail" role="status">Pilih lencana untuk melihat kriterianya.</p>
+            <p
+              class="profil-badge-detail"
+              id="profil-badge-detail"
+              role="status"
+              >Pilih lencana untuk melihat kriterianya.</p
+            >
           </section>
 
-          <section class="card-surface profil-card" aria-labelledby="profil-reviews">
+          <section
+            class="card-surface profil-card"
+            aria-labelledby="profil-reviews"
+          >
             <header class="profil-card-heading">
               <h2 id="profil-reviews">Ulasan</h2>
-              <div class="profil-tabs" role="tablist" aria-label="Sumber ulasan">
-                <button type="button" role="tab" id="profil-tab-client" aria-selected="true" aria-controls="profil-reviews-client">Dari Client (28)</button>
-                <button type="button" role="tab" id="profil-tab-volunteer" aria-selected="false" aria-controls="profil-reviews-volunteer" tabindex="-1">Dari Volunteer (12)</button>
+              <div
+                class="profil-tabs"
+                role="tablist"
+                aria-label="Sumber ulasan"
+              >
+                <button
+                  type="button"
+                  role="tab"
+                  id="profil-tab-client"
+                  aria-selected="true"
+                  aria-controls="profil-reviews-client"
+                  >Dari Client (28)</button
+                >
+                <button
+                  type="button"
+                  role="tab"
+                  id="profil-tab-volunteer"
+                  aria-selected="false"
+                  aria-controls="profil-reviews-volunteer"
+                  tabindex="-1"
+                  >Dari Volunteer (12)</button
+                >
               </div>
             </header>
-            <div class="profil-review-panel" id="profil-reviews-client" role="tabpanel" aria-labelledby="profil-tab-client" tabindex="0">
+            <div
+              class="profil-review-panel"
+              id="profil-reviews-client"
+              role="tabpanel"
+              aria-labelledby="profil-tab-client"
+              tabindex="0"
+            >
               <div class="profil-review-summary">
-                <p class="profil-score"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg> 4.8 <span>/ 5.0</span></p>
-                <ul class="card-list profil-chips" aria-label="Tag ulasan"><li>Tepat waktu · 19</li><li>Rapi · 16</li><li>Komunikatif · 12</li></ul>
+                <p class="profil-score"
+                  ><svg class="icon" aria-hidden="true">
+                    <use href="#i-star" />
+                  </svg>
+                  4.8 <span>/ 5.0</span></p
+                >
+                <ul class="card-list profil-chips" aria-label="Tag ulasan"
+                  ><li>Tepat waktu · 19</li
+                  ><li>Rapi · 16</li
+                  ><li>Komunikatif · 12</li></ul
+                >
               </div>
               <ul class="card-list profil-reviews">
-                <li><span class="avatar avatar--mint profil-review-avatar" aria-hidden="true">NW</span><div><header><strong>Naswa Ayunda</strong><span class="profil-stars" aria-hidden="true">★★★★★</span><span class="sr-only">5 dari 5 bintang</span></header><p>Laporan praktikum sudah sampai di Gedung M sebelum kelas mulai. Ahmad sempat konfirmasi jumlah halaman sebelum ngeprint, jadi nggak ada yang kurang.</p></div></li>
-                <li><span class="avatar avatar--mint profil-review-avatar" aria-hidden="true">SN</span><div><header><strong>Siti Nurhaliza</strong><span class="profil-stars" aria-hidden="true">★★★★<span>☆</span></span><span class="sr-only">4 dari 5 bintang</span></header><p>Rekap surveinya rapi dan rumusnya gampang dicek. Nama kolom sempat perlu disesuaikan, tapi langsung dibetulkan.</p></div></li>
+                <li
+                  ><span
+                    class="avatar avatar--mint profil-review-avatar"
+                    aria-hidden="true"
+                    >NW</span
+                  ><div
+                    ><header
+                      ><strong>Naswa Ayunda</strong
+                      ><span class="profil-stars" aria-hidden="true">★★★★★</span
+                      ><span class="sr-only">5 dari 5 bintang</span></header
+                    ><p
+                      >Laporan praktikum sudah sampai di Gedung M sebelum kelas
+                      mulai. Ahmad sempat konfirmasi jumlah halaman sebelum
+                      ngeprint, jadi nggak ada yang kurang.</p
+                    ></div
+                  ></li
+                >
+                <li
+                  ><span
+                    class="avatar avatar--mint profil-review-avatar"
+                    aria-hidden="true"
+                    >SN</span
+                  ><div
+                    ><header
+                      ><strong>Siti Nurhaliza</strong
+                      ><span class="profil-stars" aria-hidden="true"
+                        >★★★★<span>☆</span></span
+                      ><span class="sr-only">4 dari 5 bintang</span></header
+                    ><p
+                      >Rekap surveinya rapi dan rumusnya gampang dicek. Nama
+                      kolom sempat perlu disesuaikan, tapi langsung
+                      dibetulkan.</p
+                    ></div
+                  ></li
+                >
               </ul>
             </div>
-            <div class="profil-review-panel" id="profil-reviews-volunteer" role="tabpanel" aria-labelledby="profil-tab-volunteer" tabindex="0" hidden>
+            <div
+              class="profil-review-panel"
+              id="profil-reviews-volunteer"
+              role="tabpanel"
+              aria-labelledby="profil-tab-volunteer"
+              tabindex="0"
+              hidden
+            >
               <div class="profil-review-summary">
-                <p class="profil-score"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg> 4.8 <span>/ 5.0</span></p>
-                <ul class="card-list profil-chips" aria-label="Tag ulasan"><li>Brief jelas · 9</li><li>Cepat merespons · 8</li><li>Ramah · 7</li></ul>
+                <p class="profil-score"
+                  ><svg class="icon" aria-hidden="true">
+                    <use href="#i-star" />
+                  </svg>
+                  4.8 <span>/ 5.0</span></p
+                >
+                <ul class="card-list profil-chips" aria-label="Tag ulasan"
+                  ><li>Brief jelas · 9</li
+                  ><li>Cepat merespons · 8</li
+                  ><li>Ramah · 7</li></ul
+                >
               </div>
               <ul class="card-list profil-reviews">
-                <li><span class="avatar avatar--mint profil-review-avatar" aria-hidden="true">NP</span><div><header><strong>Nadia Putri</strong><span class="profil-stars" aria-hidden="true">★★★★★</span><span class="sr-only">5 dari 5 bintang</span></header><p>Ukuran kertas dan titik serah terima ditulis jelas dari awal. Begitu dokumennya sampai, Ahmad langsung konfirmasi.</p></div></li>
-                <li><span class="avatar avatar--mint profil-review-avatar" aria-hidden="true">RP</span><div><header><strong>Reza Pratama</strong><span class="profil-stars" aria-hidden="true">★★★★<span>☆</span></span><span class="sr-only">4 dari 5 bintang</span></header><p>Pas barang titipannya habis, Ahmad cepat pilih pengganti. Lain kali mungkin bisa tulis alternatifnya dari awal.</p></div></li>
+                <li
+                  ><span
+                    class="avatar avatar--mint profil-review-avatar"
+                    aria-hidden="true"
+                    >NP</span
+                  ><div
+                    ><header
+                      ><strong>Nadia Putri</strong
+                      ><span class="profil-stars" aria-hidden="true">★★★★★</span
+                      ><span class="sr-only">5 dari 5 bintang</span></header
+                    ><p
+                      >Ukuran kertas dan titik serah terima ditulis jelas dari
+                      awal. Begitu dokumennya sampai, Ahmad langsung
+                      konfirmasi.</p
+                    ></div
+                  ></li
+                >
+                <li
+                  ><span
+                    class="avatar avatar--mint profil-review-avatar"
+                    aria-hidden="true"
+                    >RP</span
+                  ><div
+                    ><header
+                      ><strong>Reza Pratama</strong
+                      ><span class="profil-stars" aria-hidden="true"
+                        >★★★★<span>☆</span></span
+                      ><span class="sr-only">4 dari 5 bintang</span></header
+                    ><p
+                      >Pas barang titipannya habis, Ahmad cepat pilih pengganti.
+                      Lain kali mungkin bisa tulis alternatifnya dari awal.</p
+                    ></div
+                  ></li
+                >
               </ul>
             </div>
           </section>
@@ -187,39 +644,118 @@
     <footer class="site-footer">
       <div class="container footer-columns">
         <div class="footer-brand">
-          <a class="brand" href="./index.html" aria-label="UNJ Suruh — Home"><img src="./unj-suruh.svg" width="104" height="79" alt="UNJ Suruh"></a>
-          <p>Platform micro-task &amp; errand services<br> khusus civitas akademika UNJ.</p>
+          <a class="brand" href="./index.html" aria-label="UNJ Suruh — Home"
+            ><img src="./unj-suruh.svg" width="104" height="79" alt="UNJ Suruh"
+          /></a>
+          <p
+            >Platform micro-task &amp; errand services<br />
+            khusus civitas akademika UNJ.</p
+          >
         </div>
-        <nav aria-labelledby="footer-menu"><h2 id="footer-menu">Menu</h2><ul><li><a href="./index.html">Home</a></li><li><a href="./cari-tugas.html">Cari Tugas</a></li><li><a href="./leaderboard.html">Leaderboard</a></li><li><a href="./post-tugas.html">Post Tugas</a></li></ul></nav>
-        <nav aria-labelledby="footer-help"><h2 id="footer-help">Bantuan</h2><ul><li><a href="./cari-tugas.html#cara-kerja">Cara Kerja</a></li><li><button type="button" data-panel="faq">FAQ</button></li><li><button type="button" data-panel="terms">Syarat &amp; Ketentuan</button></li><li><button type="button" data-panel="privacy">Kebijakan Privasi</button></li></ul></nav>
-        <div><h2>Kontak Kampus</h2><address><a href="mailto:support@unjsuruh.ac.id">support@unjsuruh.ac.id</a><p>Kampus A Universitas Negeri Jakarta<br>Rawamangun, Jakarta Timur</p></address></div>
+        <nav aria-labelledby="footer-menu"
+          ><h2 id="footer-menu">Menu</h2
+          ><ul
+            ><li><a href="./index.html">Home</a></li
+            ><li><a href="./cari-tugas.html">Cari Tugas</a></li
+            ><li><a href="./leaderboard.html">Leaderboard</a></li
+            ><li><a href="./post-tugas.html">Post Tugas</a></li></ul
+          ></nav
+        >
+        <nav aria-labelledby="footer-help"
+          ><h2 id="footer-help">Bantuan</h2
+          ><ul
+            ><li><a href="./cari-tugas.html#cara-kerja">Cara Kerja</a></li
+            ><li><button type="button" data-panel="faq">FAQ</button></li
+            ><li
+              ><button type="button" data-panel="terms"
+                >Syarat &amp; Ketentuan</button
+              ></li
+            ><li
+              ><button type="button" data-panel="privacy"
+                >Kebijakan Privasi</button
+              ></li
+            ></ul
+          ></nav
+        >
+        <div
+          ><h2>Kontak Kampus</h2
+          ><address
+            ><a href="mailto:support@unjsuruh.ac.id">support@unjsuruh.ac.id</a
+            ><p
+              >Kampus A Universitas Negeri Jakarta<br />Rawamangun, Jakarta
+              Timur</p
+            ></address
+          ></div
+        >
       </div>
       <p class="copyright">&copy; 2026 UNJ Suruh. All rights reserved.</p>
     </footer>
 
-    <dialog class="modal" id="market-dialog" aria-labelledby="dialog-title" aria-describedby="dialog-description">
+    <dialog
+      class="modal"
+      id="market-dialog"
+      aria-labelledby="dialog-title"
+      aria-describedby="dialog-description"
+    >
       <div class="modal-inner">
-        <button class="modal-close" type="button" aria-label="Tutup dialog" data-close><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
-        <h2 id="dialog-title"></h2><p id="dialog-description"></p><div id="dialog-content"></div>
+        <button
+          class="modal-close"
+          type="button"
+          aria-label="Tutup dialog"
+          data-close
+          ><svg class="icon" aria-hidden="true"><use href="#i-close" /></svg
+        ></button>
+        <h2 id="dialog-title"></h2><p id="dialog-description"></p
+        ><div id="dialog-content"></div>
       </div>
     </dialog>
     <div class="toast" id="market-toast" role="status"></div>
 
-    <dialog class="modal detail-chat" id="profil-chat" aria-labelledby="profil-chat-heading" aria-describedby="profil-chat-note">
+    <dialog
+      class="modal detail-chat"
+      id="profil-chat"
+      aria-labelledby="profil-chat-heading"
+      aria-describedby="profil-chat-note"
+    >
       <div class="detail-chat-inner">
         <header class="detail-chat-heading">
           <span class="avatar" aria-hidden="true">AF</span>
-          <div><h2 id="profil-chat-heading">Chat dengan Ahmad</h2><p id="profil-chat-note">Simulasi · Pesan tidak dikirim ke Ahmad</p></div>
-          <form method="dialog"><button class="modal-close" type="submit" aria-label="Tutup chat"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></form>
+          <div
+            ><h2 id="profil-chat-heading">Chat dengan Ahmad</h2
+            ><p id="profil-chat-note"
+              >Simulasi · Pesan tidak dikirim ke Ahmad</p
+            ></div
+          >
+          <form method="dialog"
+            ><button class="modal-close" type="submit" aria-label="Tutup chat"
+              ><svg class="icon" aria-hidden="true">
+                <use href="#i-close" /></svg></button
+          ></form>
         </header>
-        <div class="detail-chat-log" role="log" aria-label="Pesan chat" tabindex="0">
+        <div
+          class="detail-chat-log"
+          role="log"
+          aria-label="Pesan chat"
+          tabindex="0"
+        >
           <ol class="detail-chat-messages card-list" id="profil-chat-messages">
-            <li class="detail-message"><span>Ahmad Fadhlan · Demo</span><p>Halo! Ada tugas yang bisa aku bantu?</p></li>
+            <li class="detail-message"
+              ><span>Ahmad Fadhlan · Demo</span
+              ><p>Halo! Ada tugas yang bisa aku bantu?</p></li
+            >
           </ol>
         </div>
         <form class="detail-chat-form" id="profil-chat-form" method="dialog">
           <label class="sr-only" for="profil-chat-input">Pesan demo</label>
-          <input id="profil-chat-input" type="text" placeholder="Tulis pesan..." maxlength="300" autocomplete="off" required autofocus>
+          <input
+            id="profil-chat-input"
+            type="text"
+            placeholder="Tulis pesan..."
+            maxlength="300"
+            autocomplete="off"
+            required
+            autofocus
+          />
           <button class="button button--hero" type="submit">Kirim</button>
         </form>
       </div>
