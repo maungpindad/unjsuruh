@@ -1,8 +1,5 @@
 const marketShell = (() => {
   const panels = {
-    profile: ['Profil Saya', 'Ahmad Fadhlan · 1512XXXXXX · Mahasiswa UNJ Verified'],
-    settings: ['Pengaturan Akun', 'Pengaturan akun tidak diubah dalam demo ini.'],
-    dashboard: ['Tugas Saya', 'Lihat tugas yang kamu ambil dalam demo ini.'],
     notifications: ['Semua Notifikasi', 'Riwayat notifikasi akun demo UNJ Suruh.'],
     faq: ['Pertanyaan Umum', 'Cari berdasarkan kata kunci, pilih kategori, lalu buka detail atau ambil tugas untuk mencoba alurnya.'],
     terms: ['Syarat & Ketentuan', 'Ini simulasi. Tidak ada penugasan, transaksi, atau pembayaran sungguhan.'],
@@ -17,7 +14,6 @@ const marketShell = (() => {
   const toast = document.querySelector('#market-toast');
   let returnFocus;
   let toastTimer;
-  let dashboardTasks = [];
 
   function notify(message) {
     clearTimeout(toastTimer);
@@ -56,7 +52,10 @@ const marketShell = (() => {
   });
 
   document.querySelector('#market-logout').addEventListener('click', () => {
-    try { localStorage.removeItem('unjsuruh:demo-login'); } catch { /* Proceed to login without storage. */ }
+    try {
+      localStorage.removeItem('isLoggedIn');
+      localStorage.removeItem('unjsuruh:demo-login');
+    } catch { /* Follow the login link even if storage is unavailable. */ }
   });
 
   function openModal(title, description, source) {
@@ -93,16 +92,6 @@ const marketShell = (() => {
       list.removeAttribute('id');
       content.append(list);
     }
-    if (kind === 'dashboard' && dashboardTasks.length) {
-      const list = document.createElement('ul');
-      list.className = 'market-dialog-list';
-      for (const title of dashboardTasks) {
-        const item = document.createElement('li');
-        item.textContent = title;
-        list.append(item);
-      }
-      content.append(list);
-    }
     addModalActions(modalButton('Tutup', 'quiet', () => dialog.close()));
   }
 
@@ -118,10 +107,5 @@ const marketShell = (() => {
 
   dialog.addEventListener('close', () => returnFocus?.focus({ preventScroll: true }));
 
-  function updateDashboard(titles) {
-    dashboardTasks = titles;
-    document.querySelector('#dashboard-count').textContent = 2 + titles.length;
-  }
-
-  return { dialog, content, openModal, modalButton, addModalActions, notify, updateDashboard };
+  return { dialog, content, openModal, modalButton, addModalActions, notify };
 })();

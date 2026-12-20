@@ -106,7 +106,7 @@
 .detail-poster-row .avatar, .detail-chat-heading .avatar { width: 3.5rem; background: var(--teal-button); color: var(--paper); font-size: 1.15rem; }
 .detail-rating { display: flex; align-items: center; gap: .35rem; font-size: .85rem; }
 .detail-rating .icon { color: var(--teal-text); }
-.detail-poster .detail-link { display: block; margin-inline: auto; }
+.detail-poster .detail-link { display: block; width: fit-content; margin-inline: auto; }
 
 .detail-chat {
   position: fixed;

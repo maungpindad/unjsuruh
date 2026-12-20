@@ -1,5 +1,5 @@
 (() => {
-  const { dialog, content, openModal, modalButton, addModalActions, notify, updateDashboard } = marketShell;
+  const { dialog, content, openModal, modalButton, addModalActions, notify } = marketShell;
   const taskId = document.querySelector('#root').dataset.taskId;
   const title = document.querySelector('#detail-task-title').textContent;
   const claimButton = document.querySelector('#detail-claim');
@@ -26,7 +26,6 @@
     if (!taskStorage.readClaims().has(taskId)) return;
     claimButton.textContent = 'Tugas Sedang Kamu Kerjakan';
     claimButton.disabled = true;
-    updateDashboard([title]);
   }
 
   syncClaim();

@@ -5,9 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Nilai pengalamanmu setelah menyelesaikan tugas di UNJ Suruh.">
     <title>Beri Rating — UNJ Suruh</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap">
     <link rel="icon" href="./unj-suruh.svg" type="image/svg+xml">
     <link rel="stylesheet" href="./style.css">
     <link rel="stylesheet" href="./cari-tugas.css">
@@ -71,20 +68,18 @@
             <footer class="notification-footer"><button class="market-link" type="button" data-panel="notifications">Lihat Semua Notifikasi</button></footer>
           </section>
           <button class="market-profile" type="button" data-popover="market-profile" aria-expanded="false" aria-controls="market-profile" aria-label="Menu profil Ahmad Fadhlan">
-            <img src="./marketplace-avatar.webp" width="52" height="52" alt=""><svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg>
+            <span class="avatar avatar--account" aria-hidden="true">AF</span><svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg>
           </button>
           <section class="market-popover profile-popover" id="market-profile" aria-labelledby="profile-heading" hidden>
-            <header class="profile-heading">
-              <img src="./marketplace-avatar.webp" width="52" height="52" alt="">
+            <a class="profile-heading" href="profil.html?user=af">
+              <span class="avatar avatar--account" aria-hidden="true">AF</span>
               <div><h2 id="profile-heading">Ahmad Fadhlan</h2><p class="profile-nim">1512XXXXXX</p><span class="verified-pill"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Mahasiswa UNJ Verified</span></div>
-            </header>
+            </a>
             <div class="profile-wallet"><span>Saldo UNJ Suruh</span><strong>Rp 125.000</strong></div>
             <ul class="card-list profile-links">
-              <li><button type="button" data-panel="profile"><svg class="icon" aria-hidden="true"><use href="#i-user"/></svg> Profil Saya</button></li>
-              <li><button class="profile-dashboard" type="button" data-panel="dashboard"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg> Tugas Saya (Dashboard) <span id="dashboard-count">2</span></button></li>
-              <li><button type="button" data-panel="settings"><svg class="icon" aria-hidden="true"><use href="#i-settings"/></svg> Pengaturan Akun</button></li>
+              <li><a href="profil.html?user=af"><svg class="icon" aria-hidden="true"><use href="#i-user"/></svg> Profil Saya</a></li>
             </ul>
-            <footer class="profile-footer"><a href="./login.html" id="market-logout"><svg class="icon" aria-hidden="true"><use href="#i-exit"/></svg> Keluar (Log Out)</a></footer>
+            <footer class="profile-footer"><a href="login.html" class="logout-btn" id="market-logout"><svg class="icon" aria-hidden="true"><use href="#i-exit"/></svg> Keluar (Log Out)</a></footer>
           </section>
         </div>
       </div>

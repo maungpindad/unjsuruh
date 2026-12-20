@@ -4,7 +4,7 @@ const categories = {
 };
 const tasks = [
   {
-    category: 'print', title: 'Print & Antar Dokumen ke Gedung M', urgent: true, detailHref: './detail-tugas.html',
+    category: 'print', title: 'Print & Antar Dokumen ke Gedung M', urgent: true,
     description: 'Butuh print dokumen tugas sebelum kelas dimulai, tapi sedang tidak bisa meninggalkan ruang kuliah.',
     location: 'Kampus A Rawamangun', deadline: 'Hari ini, 12.30', distance: 0.4,
     poster: 'Ahmad Fadhlan', rating: '4.8', price: 25000, bidders: 3,
@@ -81,11 +81,10 @@ const results = document.querySelector('#market-results');
 const count = document.querySelector('#market-count');
 const empty = document.querySelector('#market-empty');
 const loadMore = document.querySelector('#market-more');
-const { dialog, content: dialogContent, openModal, modalButton, addModalActions, notify, updateDashboard } = marketShell;
-const categorySelect = document.querySelector('#market-category');
+const { dialog, content: dialogContent, openModal, modalButton, addModalActions, notify } = marketShell;
 const categoryButtons = [...document.querySelectorAll('[data-category]')];
 const sortButtons = [...document.querySelectorAll('[data-sort]')];
-const searches = [...document.querySelectorAll('#nav-query, #market-query')];
+const searchInput = document.querySelector('#nav-query');
 const cardTemplate = document.querySelector('#market-card-template');
 const numberFormat = new Intl.NumberFormat('id-ID');
 const deadlineFormat = new Intl.DateTimeFormat('id-ID', { dateStyle: 'medium', timeStyle: 'short' });
@@ -123,13 +122,6 @@ function renderCard(task) {
   const bookmark = card.querySelector('[data-action="bookmark"]');
   bookmark.setAttribute('aria-label', `Simpan tugas: ${task.title}`);
   bookmark.setAttribute('aria-pressed', saved.has(task.id));
-  if (task.detailHref) {
-    const link = document.createElement('a');
-    link.className = 'button button--outline';
-    link.href = task.detailHref;
-    link.textContent = 'Lihat Detail';
-    card.querySelector('[data-action="detail"]').replaceWith(link);
-  }
   if (claimed.has(String(task.id))) markTaken(card.querySelector('[data-action="take"]'));
   return card;
 }
@@ -170,7 +162,6 @@ function resetLimit() {
 
 function setCategory(value) {
   category = value;
-  categorySelect.value = value;
   for (const button of categoryButtons) button.setAttribute('aria-pressed', String(button.dataset.category === value));
   resetLimit();
 }
@@ -183,28 +174,26 @@ function setSort(value) {
 
 function setQuery(value) {
   query = value;
-  for (const input of searches) if (input.value !== value) input.value = value;
+  if (searchInput.value !== value) searchInput.value = value;
   resetLimit();
 }
 
 function clearFilters() {
   query = '';
-  for (const input of searches) input.value = '';
+  searchInput.value = '';
   sort = 'recent';
   for (const button of sortButtons) button.setAttribute('aria-pressed', String(button.dataset.sort === sort));
   setCategory('all');
 }
 
-for (const input of searches) {
-  input.addEventListener('input', () => setQuery(input.value));
-  input.form.addEventListener('submit', (event) => {
-    event.preventDefault();
-    document.querySelector('#market-feed').scrollIntoView({ block: 'start' });
-  });
-}
+searchInput.addEventListener('input', () => setQuery(searchInput.value));
+searchInput.form.addEventListener('submit', (event) => {
+  event.preventDefault();
+  setQuery(searchInput.value);
+  document.querySelector('#market-feed').scrollIntoView({ block: 'start' });
+});
 for (const button of categoryButtons) button.addEventListener('click', () => setCategory(button.dataset.category));
 for (const button of sortButtons) button.addEventListener('click', () => setSort(button.dataset.sort));
-categorySelect.addEventListener('change', () => setCategory(categorySelect.value));
 document.querySelector('#clear-market').addEventListener('click', () => {
   clearFilters();
   categoryButtons[0].focus();
@@ -221,38 +210,31 @@ loadMore.addEventListener('click', () => {
   }
 });
 
-function showTaskModal(task, isTake, origin) {
-  openModal(isTake ? 'Ambil Tugas' : task.title, isTake ? 'Konfirmasi untuk menambahkan tugas ini ke dashboard demo.' : task.description, origin);
+function showClaimModal(task, origin) {
+  openModal('Ambil Tugas', 'Konfirmasi untuk mengambil tugas ini dalam demo.', origin);
   const summary = document.createElement('div');
   summary.className = 'task-summary';
   const title = document.createElement('strong');
-  title.textContent = isTake ? task.title : `${task.location} · ${task.deadline}`;
+  title.textContent = task.title;
   const fee = document.createElement('span');
   fee.textContent = formatPrice(task.price);
   summary.append(title, fee);
-  if (!isTake && typeof task.attachmentName === 'string' && task.attachmentName) {
+  if (typeof task.attachmentName === 'string' && task.attachmentName) {
     const attachment = document.createElement('small');
     attachment.textContent = `Lampiran: ${task.attachmentName} (nama file saja)`;
     summary.append(attachment);
   }
   dialogContent.append(summary);
-  const close = modalButton(isTake ? 'Batal' : 'Tutup', 'quiet', () => dialog.close());
-  if (claimed.has(String(task.id))) {
-    addModalActions(close);
-  } else if (isTake) {
-    addModalActions(close, modalButton('Konfirmasi', 'hero', () => {
+  addModalActions(
+    modalButton('Batal', 'quiet', () => dialog.close()),
+    modalButton('Konfirmasi', 'hero', () => {
       taskStorage.claim(task.id);
       markTaken(origin.closest('.market-card').querySelector('[data-action="take"]'));
-      syncClaims();
+      claimed = taskStorage.readClaims();
       dialog.close();
-      notify('Tugas ditambahkan ke dashboard demo.');
-    }));
-  } else {
-    addModalActions(close, modalButton('Ambil Tugas', 'hero', () => {
-      showTaskModal(task, true, origin);
-      dialog.querySelector('[data-close]').focus();
-    }));
-  }
+      notify('Tugas berhasil diambil.');
+    }),
+  );
 }
 
 results.addEventListener('click', (event) => {
@@ -267,18 +249,12 @@ results.addEventListener('click', (event) => {
     notify(toSave ? 'Tugas disimpan.' : 'Tugas dihapus dari simpanan.');
     return;
   }
-  showTaskModal(task, button.dataset.action === 'take', button);
+  if (button.dataset.action === 'take' && !claimed.has(String(task.id))) showClaimModal(task, button);
 });
 
-function syncClaims() {
-  claimed = taskStorage.readClaims();
-  updateDashboard(tasks.filter((item) => claimed.has(String(item.id))).map((item) => item.title));
-}
-
-syncClaims();
 setQuery(new URLSearchParams(window.location.search).get('q') ?? '');
 window.addEventListener('pageshow', (event) => {
   if (!event.persisted) return;
-  syncClaims();
+  claimed = taskStorage.readClaims();
   renderTasks();
 });

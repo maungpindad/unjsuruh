@@ -5,9 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Temukan bantuan tugas dan pekerjaan kampus dari sesama mahasiswa Universitas Negeri Jakarta.">
     <title>Cari Tugas — UNJ Suruh</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap">
     <link rel="icon" href="./unj-suruh.svg" type="image/svg+xml">
     <link rel="stylesheet" href="./style.css">
     <link rel="stylesheet" href="./cari-tugas.css">
@@ -43,7 +40,7 @@
         <nav class="primary-nav" aria-label="Navigasi utama">
           <a href="./index.html">Home</a>
           <a href="./cari-tugas.html" aria-current="page">Cari Tugas</a>
-          <a href="./index.html#leaderboard">Leaderboard</a>
+          <a href="./leaderboard.html">Leaderboard</a>
         </nav>
         <form class="search" id="nav-search" action="./cari-tugas.html" role="search" aria-label="Pencarian navigasi">
           <label class="sr-only" for="nav-query">Cari tugas atau jasa</label>
@@ -74,43 +71,33 @@
             <footer class="notification-footer"><button class="market-link" type="button" data-panel="notifications">Lihat Semua Notifikasi</button></footer>
           </section>
           <button class="market-profile" type="button" data-popover="market-profile" aria-expanded="false" aria-controls="market-profile" aria-label="Menu profil Ahmad Fadhlan">
-            <img src="./marketplace-avatar.webp" width="52" height="52" alt=""><svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg>
+            <span class="avatar avatar--account" aria-hidden="true">AF</span><svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg>
           </button>
           <section class="market-popover profile-popover" id="market-profile" aria-labelledby="profile-heading" hidden>
-            <header class="profile-heading">
-              <img src="./marketplace-avatar.webp" width="52" height="52" alt="">
+            <a class="profile-heading" href="profil.html?user=af">
+              <span class="avatar avatar--account" aria-hidden="true">AF</span>
               <div><h2 id="profile-heading">Ahmad Fadhlan</h2><p class="profile-nim">1512XXXXXX</p><span class="verified-pill"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Mahasiswa UNJ Verified</span></div>
-            </header>
+            </a>
             <div class="profile-wallet"><span>Saldo UNJ Suruh</span><strong>Rp 125.000</strong></div>
             <ul class="card-list profile-links">
-              <li><button type="button" data-panel="profile"><svg class="icon" aria-hidden="true"><use href="#i-user"/></svg> Profil Saya</button></li>
-              <li><button class="profile-dashboard" type="button" data-panel="dashboard"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg> Tugas Saya (Dashboard) <span id="dashboard-count">2</span></button></li>
-              <li><button type="button" data-panel="settings"><svg class="icon" aria-hidden="true"><use href="#i-settings"/></svg> Pengaturan Akun</button></li>
+              <li><a href="profil.html?user=af"><svg class="icon" aria-hidden="true"><use href="#i-user"/></svg> Profil Saya</a></li>
             </ul>
-            <footer class="profile-footer"><a href="./login.html" id="market-logout"><svg class="icon" aria-hidden="true"><use href="#i-exit"/></svg> Keluar (Log Out)</a></footer>
+            <footer class="profile-footer"><a href="login.html" class="logout-btn" id="market-logout"><svg class="icon" aria-hidden="true"><use href="#i-exit"/></svg> Keluar (Log Out)</a></footer>
           </section>
         </div>
       </div>
     </header>
 
     <main class="market-main" id="root" tabindex="-1">
-      <section class="market-hero" aria-labelledby="market-heading">
+      <section class="market-hero card-surface" aria-labelledby="market-heading">
         <div class="market-intro">
-          <h1 id="market-heading">Butuh bantuan atau<br> mau cari cuan di kampus?</h1>
+          <h1 id="market-heading">Cari Tugas &amp; Bantuan Kampus</h1>
           <p>Temukan tugas dari sesama mahasiswa UNJ, aman lewat escrow.</p>
-          <form class="market-search" id="market-search" role="search" aria-label="Pencarian marketplace">
-            <div class="market-search-field"><label class="sr-only" for="market-query">Cari tugas</label><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><input id="market-query" type="search" placeholder='Cari tugas, misal "print dokumen"' autocomplete="off" aria-controls="market-results"></div>
-            <label class="sr-only" for="market-category">Kategori tugas</label>
-            <select id="market-category" aria-controls="market-results">
-              <option value="all">Semua kategori</option><option value="print">Print &amp; Antar</option><option value="titip">Titip Beli</option><option value="antar">Antar Barang</option><option value="ketik">Ketik &amp; Edit</option><option value="desain">Desain Grafis</option><option value="data">Olah Data</option><option value="sayembara">Sayembara</option>
-            </select>
-            <button class="button button--hero" type="submit">Cari</button>
-          </form>
         </div>
         <dl class="market-stats" aria-label="Statistik marketplace">
           <div><dt>Tugas aktif</dt><dd data-catalog-count>128</dd></div>
-          <div><dt>Mahasiswa terverifikasi</dt><dd>1.2K</dd></div>
-          <div><dt>Dibayarkan minggu ini</dt><dd>Rp 4,8 Jt</dd></div>
+          <div><dt>Terverifikasi</dt><dd>1.2K</dd></div>
+          <div><dt>Cair minggu ini</dt><dd class="market-stat-paid">Rp 4,8 Jt</dd></div>
         </dl>
       </section>
 
@@ -141,7 +128,6 @@
           <div class="empty-state" id="market-empty" hidden>
             <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><h3>Tidak ada tugas yang cocok</h3><p>Coba kata kunci atau kategori lain.</p><button class="button button--outline" type="button" id="clear-market">Lihat Semua Tugas</button>
           </div>
-          <div class="market-load"><button class="button button--outline" type="button" id="market-more">Muat Lebih Banyak</button></div>
         </section>
         <aside class="market-guide" id="cara-kerja" aria-labelledby="guide-heading">
           <h2 id="guide-heading">Cara Kerja</h2>
@@ -151,6 +137,7 @@
             <li><span aria-hidden="true">3</span><div><h3>Selesai &amp; beri rating</h3><p>Dana cair ke volunteer, kedua pihak saling menilai.</p></div></li>
           </ol>
         </aside>
+        <div class="market-load"><button class="button button--outline" type="button" id="market-more">Muat Lebih Banyak</button></div>
       </div>
     </main>
 
@@ -160,7 +147,7 @@
           <a class="brand" href="./index.html" aria-label="UNJ Suruh — Home"><img src="./unj-suruh.svg" width="104" height="79" alt="UNJ Suruh"></a>
           <p>Platform micro-task &amp; errand services<br> khusus civitas akademika UNJ.</p>
         </div>
-        <nav aria-labelledby="footer-menu"><h2 id="footer-menu">Menu</h2><ul><li><a href="./index.html">Home</a></li><li><a href="./cari-tugas.html" aria-current="page">Cari Tugas</a></li><li><a href="./index.html#leaderboard">Leaderboard</a></li><li><a href="./post-tugas.html">Post Tugas</a></li></ul></nav>
+        <nav aria-labelledby="footer-menu"><h2 id="footer-menu">Menu</h2><ul><li><a href="./index.html">Home</a></li><li><a href="./cari-tugas.html" aria-current="page">Cari Tugas</a></li><li><a href="./leaderboard.html">Leaderboard</a></li><li><a href="./post-tugas.html">Post Tugas</a></li></ul></nav>
         <nav aria-labelledby="footer-help"><h2 id="footer-help">Bantuan</h2><ul><li><a href="#cara-kerja">Cara Kerja</a></li><li><button type="button" data-panel="faq">FAQ</button></li><li><button type="button" data-panel="terms">Syarat &amp; Ketentuan</button></li><li><button type="button" data-panel="privacy">Kebijakan Privasi</button></li></ul></nav>
         <div><h2>Kontak Kampus</h2><address><a href="mailto:support@unjsuruh.ac.id">support@unjsuruh.ac.id</a><p>Kampus A Universitas Negeri Jakarta<br>Rawamangun, Jakarta Timur</p></address></div>
       </div>
@@ -190,7 +177,7 @@
           <div class="market-poster"><span class="avatar" aria-hidden="true" data-field="initials"></span><div><strong data-field="poster"></strong><span class="market-rating"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><span class="sr-only">Rating </span><span data-field="rating"></span></span></div></div>
           <div class="market-price"><strong data-field="price"></strong><span><svg class="icon" aria-hidden="true"><use href="#i-bidders"/></svg> <span data-field="bidders"></span></span></div>
         </div>
-        <footer class="market-card-actions"><button class="button button--outline" type="button" data-action="detail">Lihat Detail</button><button class="button button--hero" type="button" data-action="take">Ambil Tugas</button></footer>
+        <footer class="market-card-actions"><a class="button button--outline" href="./detail-tugas.html">Lihat Detail</a><button class="button button--hero" type="button" data-action="take">Ambil Tugas</button></footer>
       </article>
     </template>
   </body>

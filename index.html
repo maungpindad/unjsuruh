@@ -5,9 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="UNJ Suruh, platform bantuan tugas dan urusan kampus khusus mahasiswa Universitas Negeri Jakarta.">
     <title>UNJ Suruh — Solusi Tugas & Urusan Kampus</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap">
     <link rel="icon" href="./unj-suruh.svg" type="image/svg+xml">
     <link rel="stylesheet" href="./style.css">
     <script src="./script.js" defer></script>
@@ -35,7 +32,7 @@
         <nav class="primary-nav" aria-label="Navigasi utama">
           <a href="#home">Home</a>
           <a href="./cari-tugas.html">Cari Tugas</a>
-          <a href="#leaderboard">Leaderboard</a>
+          <a href="./leaderboard.html">Leaderboard</a>
         </nav>
         <form class="search" id="search-form" role="search">
           <label class="sr-only" for="task-search">Cari tugas atau jasa</label>
@@ -43,7 +40,7 @@
           <input id="task-search" type="search" placeholder="Cari tugas atau jasa..." autocomplete="off" aria-controls="task-list">
         </form>
         <div class="nav-actions">
-          <button class="button button--solid" type="button" data-open="post">Post Tugas</button>
+          <a class="button button--solid" href="./post-tugas.html">Post Tugas</a>
           <a class="button button--quiet" href="./login.html">Login</a>
           <a class="button button--outline" href="./register.html">Register</a>
         </div>
@@ -62,13 +59,13 @@
             <span class="hero-icon"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg></span>
             <h2>Post Tugas / Minta Bantuan</h2>
             <p>Punya tugas menumpuk? Posting di sini dan temukan teman yang siap bantu.</p>
-            <button class="button button--hero" type="button" data-open="post">Buat Postingan</button>
+            <a class="button button--hero" href="./post-tugas.html">Buat Postingan</a>
           </article>
           <article class="hero-card lift">
             <span class="hero-icon"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg></span>
             <h2>Cari Tugas / Ambil Pekerjaan</h2>
             <p>Punya waktu luang? Bantu sesama mahasiswa dan dapatkan tambahan uang saku.</p>
-            <a class="button button--outline" href="#tugas">Jelajahi Tugas</a>
+            <a class="button button--outline" href="./cari-tugas.html">Jelajahi Tugas</a>
           </article>
         </div>
       </section>
@@ -84,7 +81,6 @@
             <button class="filter" type="button" data-filter="pengetikan" aria-pressed="false" aria-controls="task-list">Jasa Pengetikan</button>
             <button class="filter" type="button" data-filter="akademik" aria-pressed="false" aria-controls="task-list">Akademik</button>
             <button class="filter" type="button" data-filter="desain" aria-pressed="false" aria-controls="task-list">Desain &amp; Kreatif</button>
-            <button class="filter" type="button" data-filter="bantuan" aria-pressed="false" aria-controls="task-list">Jasa &amp; Bantuan</button>
           </div>
           <p id="result-count" class="sr-only" role="status"></p>
           <div class="grid-three task-grid" id="task-list">
@@ -95,7 +91,7 @@
               <div class="task-meta"><strong class="task-price">Rp 25.000</strong><span class="deadline"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg><span>Sisa 2 Jam</span></span></div>
               <footer class="task-footer">
                 <div class="task-poster"><span class="avatar" aria-hidden="true">AF</span><div><span class="poster-name">Ahmad F. <svg class="icon" role="img" aria-label="Terverifikasi"><use href="#i-verified"/></svg></span><span class="poster-major">Teknik</span></div></div>
-                <button class="button button--solid button--take" type="button" data-open="take">Ambil Tugas</button>
+                <a class="button button--solid button--take" href="./detail-tugas.html">Detail Tugas</a>
               </footer>
             </article>
             <article class="task-card lift" data-category="akademik">
@@ -105,7 +101,7 @@
               <div class="task-meta"><strong class="task-price">Rp 50.000</strong><span class="deadline"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg><span>Sisa 1 Hari</span></span></div>
               <footer class="task-footer">
                 <div class="task-poster"><span class="avatar" aria-hidden="true">SR</span><div><span class="poster-name">Siti R. <svg class="icon" role="img" aria-label="Terverifikasi"><use href="#i-verified"/></svg></span><span class="poster-major">Statistika</span></div></div>
-                <button class="button button--solid button--take" type="button" data-open="take">Ambil Tugas</button>
+                <a class="button button--solid button--take" href="./detail-tugas.html">Detail Tugas</a>
               </footer>
             </article>
             <article class="task-card lift" data-category="desain">
@@ -115,17 +111,7 @@
               <div class="task-meta"><strong class="task-price">Rp 75.000</strong><span class="deadline"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg><span>Sisa 3 Hari</span></span></div>
               <footer class="task-footer">
                 <div class="task-poster"><span class="avatar" aria-hidden="true">DK</span><div><span class="poster-name">Dina K. <svg class="icon" role="img" aria-label="Terverifikasi"><use href="#i-verified"/></svg></span><span class="poster-major">Seni Rupa</span></div></div>
-                <button class="button button--solid button--take" type="button" data-open="take">Ambil Tugas</button>
-              </footer>
-            </article>
-            <article class="task-card lift" data-category="bantuan">
-              <div class="task-badges"><span class="task-category">Jasa &amp; Bantuan</span><span class="task-place"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg><span class="task-location">Auditorium</span></span><span class="task-status sr-only">Tersedia</span></div>
-              <h3>Bantu Jadi Crew Event Pemilihan Raja Kampus</h3>
-              <p class="task-description">Butuh bantuan untuk mengatur panggung dan dokumentasi acara.</p>
-              <div class="task-meta"><strong class="task-price">Rp 40.000</strong><span class="deadline"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg><span>Sisa 5 Jam</span></span></div>
-              <footer class="task-footer">
-                <div class="task-poster"><span class="avatar" aria-hidden="true">RK</span><div><span class="poster-name">Revani K. <svg class="icon" role="img" aria-label="Terverifikasi"><use href="#i-verified"/></svg></span><span class="poster-major">Manajemen</span></div></div>
-                <button class="button button--solid button--take" type="button" data-open="take">Ambil Tugas</button>
+                <a class="button button--solid button--take" href="./detail-tugas.html">Detail Tugas</a>
               </footer>
             </article>
           </div>
@@ -133,8 +119,9 @@
             <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
             <h3>Tidak ada tugas yang cocok</h3>
             <p>Coba kata kunci lain atau pilih kategori yang berbeda.</p>
-            <button class="button button--outline" type="button" id="reset-filters">Lihat Semua Tugas</button>
+            <button class="button button--outline" type="button" id="reset-filters">Atur Ulang Filter</button>
           </div>
+          <div class="section-action"><a class="button button--outline" href="./cari-tugas.html">Lihat Semua Tugas</a></div>
         </div>
       </section>
 
@@ -187,21 +174,21 @@
           <ol class="grid-three card-list" id="ranking-preview">
             <li class="rank-card rank-card--first lift">
               <span class="rank-badge"><svg class="icon" aria-hidden="true"><use href="#i-trophy"/></svg> Rank #1</span>
-              <div class="rank-person"><span class="avatar avatar--mint" aria-hidden="true">RS</span><div><h3>Rian S. <span>— FT</span></h3><p class="rating"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg> <span class="sr-only">Rating </span>4.9/5.0</p></div></div>
-              <span class="rank-achievement"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg> Tugas Selesai</span>
+              <div class="rank-person"><span class="avatar avatar--mint" aria-hidden="true">RW</span><div><h3>Rafif Wiryawan <span>— FT</span></h3><p class="rating"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg> <span class="sr-only">Rating </span>4.9/5.0</p></div></div>
+              <span class="rank-achievement"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg> 42 Tugas Selesai</span>
             </li>
             <li class="rank-card lift">
               <span class="rank-badge"><svg class="icon" aria-hidden="true"><use href="#i-trophy"/></svg> Rank #2</span>
-              <div class="rank-person"><span class="avatar avatar--mint" aria-hidden="true">DA</span><div><h3>Dinda A. <span>— FIP</span></h3><p class="rating"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg> <span class="sr-only">Rating </span>4.8/5.0</p></div></div>
-              <span class="rank-achievement"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg> Tugas Selesai</span>
+              <div class="rank-person"><span class="avatar avatar--mint" aria-hidden="true">NW</span><div><h3>Naswa Ayunda <span>— FBS</span></h3><p class="rating"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg> <span class="sr-only">Rating </span>4.9/5.0</p></div></div>
+              <span class="rank-achievement"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg> 39 Tugas Selesai</span>
             </li>
             <li class="rank-card lift">
               <span class="rank-badge"><svg class="icon" aria-hidden="true"><use href="#i-trophy"/></svg> Rank #3</span>
-              <div class="rank-person"><span class="avatar avatar--mint" aria-hidden="true">BK</span><div><h3>Bagas K. <span>— FMIPA</span></h3><p class="rating"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg> <span class="sr-only">Rating </span>4.7/5.0</p></div></div>
-              <span class="rank-achievement"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg> Tugas Selesai</span>
+              <div class="rank-person"><span class="avatar avatar--mint" aria-hidden="true">DP</span><div><h3>Dimas Prasetyo <span>— FE</span></h3><p class="rating"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg> <span class="sr-only">Rating </span>4.8/5.0</p></div></div>
+              <span class="rank-achievement"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg> 37 Tugas Selesai</span>
             </li>
           </ol>
-          <div class="section-action"><button class="button button--amber-outline" type="button" data-open="ranking">Lihat Seluruh Leaderboard</button></div>
+          <div class="section-action"><a class="button button--amber-outline" href="./leaderboard.html">Lihat Seluruh Leaderboard</a></div>
         </div>
       </section>
 
@@ -238,7 +225,7 @@
           <a class="brand" href="#home" aria-label="UNJ Suruh — Home"><img src="./unj-suruh.svg" width="104" height="79" alt="UNJ Suruh"></a>
           <p>Platform micro-task &amp; errand services<br> khusus civitas akademika UNJ.</p>
         </div>
-        <nav aria-labelledby="footer-menu"><h2 id="footer-menu">Menu</h2><ul><li><a href="#home">Home</a></li><li><a href="./cari-tugas.html">Cari Tugas</a></li><li><a href="#leaderboard">Leaderboard</a></li><li><button type="button" data-open="post">Post Tugas</button></li></ul></nav>
+        <nav aria-labelledby="footer-menu"><h2 id="footer-menu">Menu</h2><ul><li><a href="#home">Home</a></li><li><a href="./cari-tugas.html">Cari Tugas</a></li><li><a href="./leaderboard.html">Leaderboard</a></li><li><a href="./post-tugas.html">Post Tugas</a></li></ul></nav>
         <nav aria-labelledby="footer-help"><h2 id="footer-help">Bantuan</h2><ul><li><a href="#cara-kerja">Cara Kerja</a></li><li><button type="button" data-open="faq">FAQ</button></li><li><button type="button" data-open="terms">Syarat &amp; Ketentuan</button></li><li><button type="button" data-open="privacy">Kebijakan Privasi</button></li></ul></nav>
         <div><h2>Kontak Kampus</h2><address><a href="mailto:support@unjsuruh.ac.id">support@unjsuruh.ac.id</a><p>Kampus A Universitas Negeri Jakarta<br>Rawamangun, Jakarta Timur</p></address></div>
       </div>
@@ -250,34 +237,7 @@
         <button class="modal-close" type="button" aria-label="Tutup dialog" data-close><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
         <h2 id="dialog-title"></h2>
         <p id="dialog-description"></p>
-        <div id="dialog-content"></div>
       </div>
     </dialog>
-    <div class="toast" id="notification" role="status"></div>
-
-    <template id="post-template">
-      <form class="modal-form" id="post-form" method="dialog">
-        <label>Judul tugas <input name="title" required maxlength="90" placeholder="Contoh: Bantu print dokumen"></label>
-        <label>Deskripsi <textarea name="description" required maxlength="250" rows="3" placeholder="Jelaskan bantuan yang kamu butuhkan"></textarea></label>
-        <div class="form-row">
-          <label>Kategori <select name="category" required><option value="pengetikan">Jasa Pengetikan</option><option value="akademik">Akademik</option><option value="desain">Desain &amp; Kreatif</option><option value="bantuan">Jasa &amp; Bantuan</option></select></label>
-          <label>Fee (Rp) <input name="price" type="number" min="1000" max="100000000" step="1000" required placeholder="25000"></label>
-        </div>
-        <div class="modal-actions"><button class="button button--quiet" type="button" data-close>Batal</button><button class="button button--hero" type="submit">Tambah Tugas</button></div>
-      </form>
-    </template>
-    <template id="take-template">
-      <div class="task-summary"><strong></strong><span></span></div>
-      <div class="modal-actions"><button class="button button--quiet" type="button" data-close>Batal</button><button class="button button--hero" type="button" data-confirm>Konfirmasi</button></div>
-    </template>
-    <template id="ranking-template">
-      <ol class="ranking-full">
-        <li><span>Rian S. — FT</span><strong>4.9/5.0</strong></li>
-        <li><span>Dinda A. — FIP</span><strong>4.8/5.0</strong></li>
-        <li><span>Bagas K. — FMIPA</span><strong>4.7/5.0</strong></li>
-        <li><span>Fikri M. — FEB</span><strong>4.6/5.0</strong></li>
-        <li><span>Revani K. — FE</span><strong>4.5/5.0</strong></li>
-      </ol>
-    </template>
   </body>
 </html>

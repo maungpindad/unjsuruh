@@ -1,3 +1,11 @@
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  src: url('./assets/plus-jakarta-sans-latin.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+}
+
 :root {
   color-scheme: light;
   --ink: #0f172a;
@@ -127,6 +135,7 @@ img { display: block; max-width: 100%; height: auto; }
 .task-poster { display: flex; align-items: center; gap: .45rem; min-width: 0; }
 .avatar { display: grid; place-items: center; flex: none; width: 2rem; aspect-ratio: 1; border-radius: 50%; background: #e5e7eb; color: var(--muted); font-size: .72rem; font-weight: 800; }
 .avatar--mint { background: var(--mint-strong); color: #134e4a; }
+.avatar--account { display: flex; align-items: center; justify-content: center; border: 1px solid var(--mint-strong); background: #e6f7f5; color: var(--teal); font-size: 1rem; }
 .poster-name { display: flex; align-items: center; gap: .2rem; font-size: .82rem; font-weight: 700; line-height: 1.2; }
 .poster-name .icon { color: var(--teal-text); }
 .poster-major { display: block; margin-top: .12rem; color: var(--subtle); font-size: .7rem; line-height: 1.2; }
@@ -163,6 +172,7 @@ img { display: block; max-width: 100%; height: auto; }
 .rank-achievement { padding: .22rem .55rem .22rem .35rem; margin-inline-start: -.35rem; border-radius: 99rem; background: var(--mint); color: var(--teal-text); font-size: .9rem; font-weight: 700; }
 .rank-achievement .icon { font-size: 1.2rem; }
 .section-action { text-align: center; margin-top: clamp(2rem, 4.3vw, 4rem); }
+.tasks .section-action { margin-top: 1.5rem; }
 .button--amber-outline { background: transparent; border-color: var(--amber); color: var(--amber-ink); padding-inline: 1.9rem; border-radius: .5rem; }
 .button--amber-outline:hover { background: var(--amber-pale); }
 
@@ -172,7 +182,7 @@ img { display: block; max-width: 100%; height: auto; }
 .testimonial figcaption { display: flex; align-items: center; gap: .7rem; margin-top: auto; font-size: .85rem; font-weight: 800; }
 .testimonial .avatar { width: 2.45rem; }
 
-.site-footer { background: var(--footer); color: var(--paper); }
+.site-footer { margin-top: 0; background: var(--footer); color: var(--paper); }
 .site-footer :focus-visible { outline-color: var(--mint-strong); }
 .footer-columns { display: grid; grid-template-columns: 1.45fr repeat(3, 1fr); gap: 2rem; padding-top: 2.45rem; }
 .site-footer h2 { font-size: .98rem; font-weight: 800; margin-bottom: .75rem; }
