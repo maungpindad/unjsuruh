@@ -1,0 +1,10 @@
+{
+  "description": "A campus task marketplace for UNJ students to post requests, find paid jobs, and connect through secure, convenient peer-to-peer help.",
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  },
+  "robots": {
+    "index": true
+  }
+}
